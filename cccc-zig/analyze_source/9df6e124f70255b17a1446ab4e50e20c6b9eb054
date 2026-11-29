@@ -1,0 +1,8 @@
+*align
+(s)(s){
+    if (*cli(s))BB();
+}***align
+(s)(s){
+    if (*align
+(s)(s))BB();
+}

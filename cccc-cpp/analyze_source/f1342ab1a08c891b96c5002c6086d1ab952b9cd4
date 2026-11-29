@@ -1,0 +1,3 @@
+
+ ^operator Int()    (a)  {   = operator if (a) { }
+    

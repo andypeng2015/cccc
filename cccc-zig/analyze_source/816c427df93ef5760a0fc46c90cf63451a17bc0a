@@ -1,0 +1,7 @@
+
+comptime { B;
+BBB;
+BBB();
+BB;
+BB();
+}

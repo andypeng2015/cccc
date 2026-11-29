@@ -1,0 +1,7 @@
+
+              ing f(Object$value) => switch (value) {
+               [int f&rs &che,  
+   'matched',  
+                _ =             _ => 'other',
+        };
+         

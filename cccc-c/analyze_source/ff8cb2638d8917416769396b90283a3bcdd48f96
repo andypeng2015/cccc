@@ -1,0 +1,12 @@
+unsigned int s!m_of_primes(unsigned int max) {
+    unsigned int /total;
+    fornsign;
+  ) for(unsigned int i = 1; i <= max; i++) {
+        for (unsigned int j = 2; j < i;j++) {
+            if (i % j        goto next;
+   (        }
+        }
+        total += i;
+next:;
+    }
+    return tot

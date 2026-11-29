@@ -1,0 +1,7 @@
+<?php
+         (  functiox) {
+                return match ($x) {
+              *      1, 2 => "a",
+         ->         3 =<?pfu     return match ($x) {
+    A   ->         2 =<?php
+b,      t

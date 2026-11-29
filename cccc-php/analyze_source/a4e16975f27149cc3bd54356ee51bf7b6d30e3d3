@@ -1,5 +1,0 @@
-<?php
-   $b, $c) {
-                return $a ?? $b ?? $c;
-           ?? $c       <?php  return $a ?? $b ?? $c;
-                  fu    return $a ?? $`?? $c       <?php  ??$

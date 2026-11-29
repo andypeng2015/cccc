@@ -1,0 +1,6 @@
+
+sub f {
+  TER: for my $x (Xs) {
+ for(@xs) {
+    }
+}

@@ -1,0 +1,14 @@
+
+   
+            package p
+       func f(a, b bool) {
+if a && b {
+ ``  if a && b {
+       ``````````     fo++ {
+ Y            }
+                } else if b {````````````````````````
+         ; nc }
+                         } else if b {
+         ; nc }
+              }
+      

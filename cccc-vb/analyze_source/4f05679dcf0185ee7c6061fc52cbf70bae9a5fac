@@ -1,0 +1,8 @@
+%    Dih { Dim png
+    ReDim Preserve xs(If(a, 5, 6))
+  &=Erase xs, ys.A = 0}
+    Using r As New Reader(If(c
+, "a", "b"))
+redimnd Using
+    ReDim Preserve xs(If(a, 5, 6))
+  &=Erase xs, ys

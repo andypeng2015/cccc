@@ -1,0 +1,16 @@
+<?php
+            mix{
+                  			  }
+ 
+       (       self::fib($n           try {
+      ?<?hp  
+p          functqon} catch 	
+               self::=ib($n - 2);
+           ?<?hp  
+p          fobjeunctqon} catch 	
+               self::fib($n - 3);
+        );
+                } catch 	
+               self::fib($n - 3);
+                        }
+        

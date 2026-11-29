@@ -1,0 +1,6 @@
+
+     package p
+         func f(ch c) {
+     select {
+            case v := <-ch:           select {        case vh:
+     n          ) +fi 

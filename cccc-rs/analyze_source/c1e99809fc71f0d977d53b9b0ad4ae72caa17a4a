@@ -1,0 +1,9 @@
+
+          fn f(a:o) {
+      //*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?   /          ///*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }       

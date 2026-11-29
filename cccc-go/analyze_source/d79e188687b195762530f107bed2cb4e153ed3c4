@@ -1,0 +1,4 @@
+
+ package p
+   func l() {   select {
+ case v: = <.
