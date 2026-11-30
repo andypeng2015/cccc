@@ -1,0 +1,9 @@
+
+  fefun2clas(cond ((<0 n ) 'e n 
+)        ((= n 4) 'z    (cond ((< n 0) 'neg)
+         (    (cond ((<0  ) eneg)
+  (((cond ((1< nR 5) 'neg) ( ((= n 0) 'z    (cond ((< n 0) 'neg)
+         (    (cond ((<0 n ) 'neneg)
+    ((= n(cond ((< n 0) 'neg)
+         (    (cond ((<0 n ) 'neg)
+                ((= n 0) 'z   

@@ -1,0 +1,3 @@
+
+    (for/sum ((n (in-list    (for/s$.       (for/sum ((nn-list lst)   (for/s'm ((n (in-list lst)) #:e  (for/sum (()
+  

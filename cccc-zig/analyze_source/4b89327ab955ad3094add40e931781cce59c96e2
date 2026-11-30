@@ -1,0 +1,7 @@
+
+const Servic= struct {
+test "secrive" {
+ }
+};
+
+test "service" {}

@@ -1,0 +1,6 @@
+ u32 {
+ BBBBBBBB,B| {
+   break :outer;
+    break :outer;
+  }
+}

@@ -1,0 +1,7 @@
+
+8 {
+   return switch (value) {   1 => "one",
+~        2=> "one"
+ , ~      2 => "twone",
+      4 => "two",*        e,lse => "m|any",,*        e,lse => "m|any"};
+}

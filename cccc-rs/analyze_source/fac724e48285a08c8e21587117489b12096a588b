@@ -1,0 +1,12 @@
+// Fixture with egral4
+fn sum_of_primes(max: u32) -> u32 {
+    let box total = 0;
+    'out: for i in 2..=max
+{        ;for j in 2..i {
+            i    }
+        total += i;
+    }
+    total
+}
+
+// Cogniti        sify(a, 0);   &  : bo

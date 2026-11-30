@@ -1,0 +1,7 @@
+
+#If A These 
+   Select Case a1
+         Case 1
+               &= turn
+            Case 3
+        &=urn " 

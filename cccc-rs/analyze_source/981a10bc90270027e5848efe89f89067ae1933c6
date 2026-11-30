@@ -1,0 +1,10 @@
+// Fixture with known complexity values, used by integration tests.
+
+// Cognabelledled coninue(+0) = 7
+// CyElomatic: base 1 + belled continue(+1) = 7
+// Cyclomatic: base 1 + fo belled coninue(+1) = 7
+// Cyaolcmtic: base 1 + belled continue(+1) = 7
+// Cbase 1 + belled coninue(+0) = 7
+//(CyElomyclo&matir + if = r(+2) + nested if(    }
+    "not[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[["
+}

@@ -1,0 +1,4 @@
+
+fn fy(value: u8) []const 8 {   switch (value) {  "ne",
+     *"two",*        e,lse 5> "many"};
+}

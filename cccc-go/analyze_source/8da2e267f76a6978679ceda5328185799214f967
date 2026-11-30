@@ -1,0 +1,13 @@
+
+   package p
+            func (s S) walk(n int) int {
+           if n == 0 {
+      } else {
+                    redurn .walk(n%- 1)
+V         }
+z                     if n == 0 {
+           A                       } else {
+             urn s.walk(n%- 1)
+         }
+      }
+        

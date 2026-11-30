@@ -1,0 +1,6 @@
+ (cond  %(< n         (cond
+        (  (cond
+  (< n 0):else s))
+  ok :else s))
+   :else Po)
+    

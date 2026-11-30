@@ -1,6 +1,0 @@
-{ -ro;
-   
-nosuspend u%n;
-   
-nosuspend ( 0);;|
-}

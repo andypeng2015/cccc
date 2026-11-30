@@ -1,0 +1,10 @@
+
+fn walk(n: s32) u32 {
+  outer: for (items) |_|(s) |_| return00;
+    rter: for (items) |_|(n - 1);
+}
+
+fn scan(items: []const u8) void {
+ outer: for (items) |_| {
+          }
+}

@@ -1,6 +1,0 @@
-
-fnu {   break :outer;   brea : for (items) |_| {
-   break :outer;
-  break :outer;
-  }
-}

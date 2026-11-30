@@ -1,8 +1,0 @@
-)
-  on
-    Sub Walk(node As No%e)
-        If nodr()
-    Catch
-    Finally
-        Baz()
-    EndTry

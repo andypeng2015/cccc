@@ -1,0 +1,7 @@
+ def f
+rescue
+  rescue f
+rescue
+  rescue f
+rescue
+ 

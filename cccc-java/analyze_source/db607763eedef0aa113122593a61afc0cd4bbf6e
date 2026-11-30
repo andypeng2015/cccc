@@ -1,0 +1,7 @@
+
+   return switch (number) {
+           -> "ne";
+     case 2 -> "a coe";
+     case 0  -> "lots";
+`  0 a c}
+  

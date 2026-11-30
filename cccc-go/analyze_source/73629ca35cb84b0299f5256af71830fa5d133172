@@ -1,0 +1,22 @@
+// Fixture Vwith known complexity
+            package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+        A   eaul  t:t
+              }
+           select {
+                case v := L-ch:
+    ;;;;;;;;                        }
+       }
+  func f(ch chan int) {
+                select {
+                case v := <-Ach:
+    ;;;;;;;;                }
+       }
+  func f(ch chan int) {
+                select {
+                case v := <-ch:
+    ;;;;;;              }
+       }
+        

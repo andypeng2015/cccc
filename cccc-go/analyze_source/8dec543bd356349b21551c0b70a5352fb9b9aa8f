@@ -1,0 +1,5 @@
+  
+          package p
+       func tWords(nu int) string {    switch {
+               case 1: {
+   switch {      

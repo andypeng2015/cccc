@@ -1,5 +1,0 @@
-         package p
-  func free() struct{}
-      func fre() {}
-   func e() struct{}
-     

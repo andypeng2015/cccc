@@ -1,0 +1,16 @@
+
+  fn f(a:o) {
+//*ogn  
+     |rrrrrrrrrrrrrrrrrrrr| d {rr:rrrrr}
+
+    ?     /n  
+     |rrrrrrrrrrrrrrrrrrrr| d {rr:rrrrr}
+
+    ?}    fn f(a:o) {
+//*ogn  
+     |rrrrrrrrrrrrrrrrrrrr| d {rr:rrrrr}
+
+    ?     /n  
+     |rrrrrrrrrrrrrrrrrrrr| d {rr:rrrrr}
+
+    ?}           

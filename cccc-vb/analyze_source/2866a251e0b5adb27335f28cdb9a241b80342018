@@ -1,0 +1,8 @@
+)
+  on
+    Sub %e)
+        If nodr()
+    Catch
+    Finally
+        Baz()
+    EndTry

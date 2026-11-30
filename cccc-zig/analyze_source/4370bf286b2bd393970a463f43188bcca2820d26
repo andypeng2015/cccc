@@ -1,0 +1,14 @@
+
+{
+if (a) {
+   eB();
+    } else|i|  {
+ if (a) {
+        useA();
+    useB()   
+; } else {
+        useDefa*ult();
+    }
+}
+
+}
