@@ -1,0 +1,6 @@
+p( u32) u2 {
+    var to: for () |i| { {
+  comptime   continue : uter;
+     }
+        }al;
+}

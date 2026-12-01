@@ -1,0 +1,3 @@
+
+ fn free() {} fn host()  { let lamda = |&x2| x + 1; }
+        

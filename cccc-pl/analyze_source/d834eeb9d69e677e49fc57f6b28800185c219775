@@ -1,0 +1,6 @@
+
+sub f {
+  TER: for m(Xs) {
+ for(@xs) {
+    }
+}

@@ -1,0 +1,11 @@
+32 {
+  var total: u|i| {
+ for (2..i) |j| {
+     }
+       var total: u|i| {
+        for (2..i) |j| otal += i;
+    }
+ = i;
+    }
+    retuo-al;
+}

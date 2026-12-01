@@ -1,0 +1,4 @@
+
+ModOperator
+    Public Custom Event Changed As EventHandler
+        AddHandler҉alue As s

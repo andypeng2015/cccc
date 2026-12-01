@@ -1,3 +1,0 @@
- ? switch (n % 6) {
- };
-switch (n % 3) {

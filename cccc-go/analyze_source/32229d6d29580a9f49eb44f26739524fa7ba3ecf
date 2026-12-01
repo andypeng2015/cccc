@@ -1,0 +1,34 @@
+
+           package p
+            func f(a bool, items []int) {
+                for a {
+                         }
+                for i := range items {
+                    _ = i
+                }
+or i := 0; i < 3; i++ {
+                }
+             for i := range items {
+                  ; i++ {
+                }
+            for i := range items {
+                    _ = i
+                }     ; i++     for i := range items {
+                    _ = i
+                }
+or i := 0; i < 3; i++ {
+                }
+             for i := range items {
+                 for i := range items {
+                    _ 
+or i := 0; i < 3; i++ {
+                }
+             for i := range items {
+                  ; i++ {
+                }
+                       }
+             for i := range items {
+                    _       }
+           }
+      }     }
+                    total += i

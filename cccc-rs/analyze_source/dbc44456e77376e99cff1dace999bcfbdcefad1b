@@ -1,0 +1,5 @@
+
+            fn f() {
+        ||||(/*ERROR*/)|y|           0000 /=0000000000010000|||yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy|||||
+||0000680   }
+        

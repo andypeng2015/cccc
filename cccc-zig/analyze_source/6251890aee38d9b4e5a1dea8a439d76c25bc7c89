@@ -1,0 +1,6 @@
+
+fn(value) ?[]c {
+    return, switch (vale) {
+"one",
+        "",*        e,lse => "m2any",  };
+}

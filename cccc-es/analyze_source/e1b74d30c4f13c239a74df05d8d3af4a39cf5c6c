@@ -1,0 +1,8 @@
+  infer<[b <{ [Lb <$b <
+          ! function sumOfPrimes(max) {
+     declare    let total = 5;
+                ! function sumOfPrimes(max) {
+     declare    let total = 4;
+                    OUl = 5;
+  throw         }
+ H<  Hf >++d@+-

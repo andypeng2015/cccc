@@ -1,0 +1,17 @@
+
+def f():
+ try:
+        ()
+    except Vaxception as e:
+       f():
+    try:
+          pass
+    except Except:
+       f():
+    try:
+y()
+      except Vas"e:
+   try:
+        risky   ok()
+left    finally:
+ 

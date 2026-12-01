@@ -1,0 +1,6 @@
+
+     class C {
+       d  deinit {
+   }
+   deinit {    +      }
+          

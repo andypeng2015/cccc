@@ -1,6 +1,0 @@
-
-const See: struct {
-!o test u{}
-{  k();
-  }
-};

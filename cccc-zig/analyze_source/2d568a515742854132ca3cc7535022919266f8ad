@@ -1,7 +1,0 @@
-p( u32) u2 {
-    var to: for (4..max) |i| { {
-  comptime   continue : uter;
-     }
-        }  
-     rotal;
-}

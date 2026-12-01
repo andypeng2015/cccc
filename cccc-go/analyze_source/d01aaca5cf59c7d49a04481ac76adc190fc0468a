@@ -1,0 +1,6 @@
+
+  package p
+     func f(a, bol) {
+  if a {  } fallthrough; i++ {
+ ;oh    fallthrough;    } f fallthrough; 
+208

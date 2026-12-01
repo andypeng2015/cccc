@@ -1,0 +1,13 @@
+
+Modune R   End Function
+ S  u b Wal   u2e P
+#If And Su
+#If And SEy(n gved : Inherits Base
+    Overrides Sub Save()
+        MyBase.Sad Sub
+End Module
+Class Derived : Inherits Base
+    Overridesb Save()
+        MyBase.Save(   )
+     Me.Flush()
+   Class

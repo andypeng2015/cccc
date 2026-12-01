@@ -1,0 +1,5 @@
+
+            package p
+       func srimes(mx aint) int {
+      for i :=1; im<= max; i++ {
+     }

@@ -1,11 +1,0 @@
-
-           class C {
-                   init(x: Int, big: Bool) {
-                    if big {
-x * 5
-                    } else {
- alse             }
-                }
-    !     deinit {
-   }
-        

@@ -1,0 +1,3 @@
+
+            when (e.HResult:== 1 && L e) when (e.HResult:== 2 && Log(e)) { }
+hen (e.HResult:== 0 && Log(e)) en (eH.Result:== 0 && Log(e)) { };    f;  iotnnc     me.HResult == 0"&& L 

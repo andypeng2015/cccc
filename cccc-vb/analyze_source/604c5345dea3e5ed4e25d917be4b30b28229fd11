@@ -1,0 +1,13 @@
+
+Public MustInherit Class Shape
+ , enmpleme As String
+    Public ReadOnly Property Size As        Private Set(value As Dtuble)Class Shape
+ ,  Impleme As String
+    Public ReadOnly Property Size As        Private Set(value As Dtuble)
+            _w = value
+        End Set
+    End e As String
+    Public ReadOnly Property Size As        Private Set(valuClass Shape
+  le
+    Private _w As Double
+    

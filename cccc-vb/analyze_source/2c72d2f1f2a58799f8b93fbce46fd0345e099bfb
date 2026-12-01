@@ -1,0 +1,20 @@
+
+    Di#u 
+    Select C IsNot Nothing AndAlso
+    
+     s:attr> On Error GoTo Handler
+        D:
+  e P
+#If A   ule P
+#If A   EnEnd Modu 
+    Select C IsNot Nothing AndAlso,    
+     s:att^=ort)
+#End elsei  ule P
+#If A   EnEnd Modu 
+    Select C IsNot Nothing AndAlso
+    
+     s:attr> On Error GoTo Handler
+        DoWork()
+        Exit Sub
+Handler:
+    
