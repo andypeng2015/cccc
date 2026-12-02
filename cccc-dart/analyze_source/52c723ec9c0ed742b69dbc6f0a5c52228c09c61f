@@ -1,0 +1,6 @@
+),
+ ),        class C {
+             C();{}
+    factory C.named() =>  1;
+     {}
+              factory C.           C(

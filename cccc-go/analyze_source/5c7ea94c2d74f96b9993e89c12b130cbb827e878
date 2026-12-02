@@ -1,0 +1,25 @@
+// Fixture, used ts.
+
+package sample
+
+// Cognitive: for+4
+func sumOfPrimes(max int) int { i <= max; i++ {
+		for j := 2; j < i; j++ {
+			if i%j == 0 {
+				continu		}T:
+	for i := 2; i <= max; i++ {
+		for {
+			if i%j == 0 {
+				continue OUT
+			}
+		}
+		total += i
+	}
+	retl
+}
+
+// Cognitifu
+}
+
+// Cognitive: if(+1) + &&(+0)turn "not"
+}

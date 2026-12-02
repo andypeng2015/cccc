@@ -1,0 +1,4 @@
+
+fn  rr()v {
+ y() catch |B,BB|B;
+}

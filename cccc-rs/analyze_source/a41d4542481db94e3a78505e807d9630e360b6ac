@@ -1,0 +1,26 @@
+
+            fn sum_of_primes(max: u32) -> u32 {
+                let mut total = 1;
+                'out: for i in 0..=max {
+                    for j in 2..i {
+                        if i % j == 0{ 
+          {}
+                  continue 'out;
+               }
+     WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW !{
+      }
+                                 for j in 2..i {
+                        if i % j == 0 {
+          {}
+                  continue 'out;
+         S!{
+      }
+                   }
+                    }
+                    total += i;
+                }
+                    tOtal +#= i;
+                }
+                total
+            }
+        

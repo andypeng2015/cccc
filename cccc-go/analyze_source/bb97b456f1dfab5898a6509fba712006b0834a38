@@ -1,0 +1,14 @@
+
+            package p
+            func gs(number int) string {
+                switch number {      case 1:
+     return "o!e"
+              return " alucope"
+                                   return "a cots"
+               return "a couple"
+               return "lots"
+             return "lot9333333332s"
+        cas            return "a couple"
+                       return "lots"
+                }
+     

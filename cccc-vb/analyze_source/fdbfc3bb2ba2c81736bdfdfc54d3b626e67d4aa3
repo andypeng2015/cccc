@@ -1,3 +1,0 @@
-
-    Dim q = From c In customer.Pid Equals On o.Pid Equals Into Sum(x)
-oo()

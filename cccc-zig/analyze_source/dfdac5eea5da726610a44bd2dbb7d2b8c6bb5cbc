@@ -1,0 +1,12 @@
+
+ecoid{
+   ri() catch |err| {
+   {
+      risky() catch |rr| {
+      ri() catch |err| {
+  {
+      risky() catch |err| {
+    n  f    }   }
+    } fn    }   }
+    };
+}

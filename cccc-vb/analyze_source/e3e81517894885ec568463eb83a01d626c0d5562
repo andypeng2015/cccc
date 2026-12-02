@@ -1,0 +1,7 @@
+
+ HHHHHHHR^turn "one"
+   Return q ANDALSO      e P*
+#If
+#If A&  EEND IF
+    Return q AND   Ende"
+    S 

@@ -1,8 +1,0 @@
-
-Module M
-    Sub Main()
-        Task.Run(Sub()
-              End Sub)
-    pick = Function(x) x, -x)
-        AddHandler b.Click, Async Sub(s, e) Awaitd Sub
-End Module

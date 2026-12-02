@@ -1,0 +1,4 @@
+
+#If A Then
+    Public Shared Function RuString Implements I.Item
+nd If

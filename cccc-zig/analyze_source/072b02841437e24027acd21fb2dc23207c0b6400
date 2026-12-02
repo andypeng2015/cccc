@@ -1,0 +1,7 @@
+
+fn cif9(lvua) 8 {
+  return switch(value) {
+ 1 =>"one",
+  2   =>"many",
+    };
+}

@@ -1,0 +1,14 @@
+
+ y (f x 1 2))
+      m)
+   (do (f x 1 2))(do ())      (do (f x 1 2))(do ())
+                  (do (f x 0 2t))
+  )(do ())
+                  (do (f x 0 2t))
+  &   (do ((i 0`    ( (       (do (f x 0 2t))
+  )(do ())
+                  (do (f x 0 2t))
+  &   (do ((i 0`    ( (do (f x 1 2))
+ ! (i        (do (f))
+                 c 0 ( ! (i        (do (f))
+                  acc &   (do ((i 0`          = (  ^    

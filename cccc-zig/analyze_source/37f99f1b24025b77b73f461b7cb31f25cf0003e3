@@ -1,0 +1,12 @@
+
+fn choose(a: bool, bool) void {
+-%  if (a) {
+       
+    }else?if (b) {
+   } else {
+    efault();
+    }
+-% if (a) {
+     } else?if (b)!{
+   } else {
+ useDefa }}

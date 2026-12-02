@@ -1,0 +1,14 @@
+
+def f():
+    try:
+       risky()
+    except ValueError:
+        pass
+    except Exceptipt Val:
+        pass
+         pass
+    else:
+        o  ?:t(+1)vd(+1)y=!( finally: ok()
+    fean(+1)y=!()
+    finally: ok()
+    feanup()

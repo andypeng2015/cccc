@@ -1,0 +1,4 @@
++  def  this() = tis(0)
+def  this= this(0)
+      def this() = this(0)
+ 
