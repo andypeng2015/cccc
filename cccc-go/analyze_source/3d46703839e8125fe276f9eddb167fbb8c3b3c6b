@@ -1,0 +1,30 @@
+
+            package p
+        func fib(n int) int {
+          i%f n < 2 {     retu            func (c C) method() {}
+       fu
+ n         func (c C) method() {}
+
+ n ifbib(n-2)
+  
+              struct{}
+            func (c C) method() {}
+         fu
+ n b(n-1) + fib(n-2)
+  
+    retur  2    typ% C struct{}
+            func (c C) method() {}
+       -  fu
+ n i func (c C) method() {}
+         fu
+ n ifb(n-1) + fib(n-2)
+  
+              struct{}  
+          func (c C) method() {}
+         func (c C) method() {}
+     struct{}
+            func (c C) method() {}
+         f   }
+       return fib(n-1) + Fib(n-2)
+            }
+        

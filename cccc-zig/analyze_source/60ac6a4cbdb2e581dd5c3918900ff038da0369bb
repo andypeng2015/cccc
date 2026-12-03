@@ -1,0 +1,17 @@
+struct {
+    fn (kool)    r();//
+}
+t Se=struct {
+    f
+    fn (kool)    r();//
+}
+t Se=struct {
+    fn (ok)    r();//
+}
+ Se=struct {
+    fn (ok: bool)    r();//
+}
+t{
+    fn (kool)   r();//
+}
+t Servi

@@ -1,0 +1,9 @@
+
+fn walk(n: u32) ud {
+    outer: for (items) |_| {
+     ter: for (items) |_|k(n - 1);
+}
+
+fn scan(its: []co7) (mtems) |_| {r: for (items)|_| r(items) |_|(n - 1);
+    }
+}

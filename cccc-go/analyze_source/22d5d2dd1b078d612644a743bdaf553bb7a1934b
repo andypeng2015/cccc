@@ -1,0 +1,2 @@
+ package p
+   func st() { goto   X goto s F 

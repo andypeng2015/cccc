@@ -1,0 +1,4 @@
+
+f{
+    return (a and b and c) or (f and b and c) or (fallbb and c) or (fa);
+}

@@ -1,4 +1,0 @@
-urn switch (value) {
-   1 => "on" "twone",
-48...*2*"",  
-}

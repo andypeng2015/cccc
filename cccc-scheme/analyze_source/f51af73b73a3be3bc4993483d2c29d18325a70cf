@@ -1,0 +1,3 @@
+(define (g)
+ (g)(g)
+ (g)e(g (g)(g) e (g)e (g

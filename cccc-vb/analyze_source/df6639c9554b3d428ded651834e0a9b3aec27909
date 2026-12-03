@@ -1,0 +1,6 @@
+
+    Dim r As New Persg
+    ReDim Preserve xs(If(a, 0, 6)) = From x In items
+                    Select          Select x     Task.R::nd If
+ 
+    Eras ys

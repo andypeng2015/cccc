@@ -1,0 +1,9 @@
+
+Module 
+#If X ThenMule M
+    Sub A(+=)
+#If X Thenale M
+    Sub A(+=)
+#If X Then asse
+    Overrides Sub Save()
+        MyClass

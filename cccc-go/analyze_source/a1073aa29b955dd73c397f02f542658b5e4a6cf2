@@ -1,0 +1,9 @@
+
+            package p
+    func f(cn int) {
+                select {
+     case v := <-ch:
+case vch:
+    case v := <-ch:          }
+       }
+    

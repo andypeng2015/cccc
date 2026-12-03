@@ -1,0 +1,8 @@
+uleing = n match {
+ case 0 => "one"
+   = n match {
+          case 1            case 2 => "a ouple"
+A        case _ => "ots"
+          }
+                   case A2  case _ => "lots"           }
+        

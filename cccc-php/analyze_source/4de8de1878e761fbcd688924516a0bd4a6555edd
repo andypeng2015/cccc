@@ -1,0 +1,7 @@
+<?php
+           return match ($x) {    3 => "b", +$OE      3 => "b", +
+,
+     +NOE      "b", +
+,
+               }<?php
+        [[ [[

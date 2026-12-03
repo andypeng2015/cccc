@@ -1,0 +1,9 @@
+#ix    else:
+   
+def f(xs):
+    return [4 for x in xs]
+it]return [x if x 2 for x in xs]
+f(xs):
+    return [x if x else 0 for x in xs]
+eturn [x if x glse 0 for x in xs]
+e tu

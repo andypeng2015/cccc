@@ -1,0 +1,4 @@
+
+ package p
+ func f(a, b,j,l) (a,b, c, boo){
+ 

@@ -1,5 +1,0 @@
-
-    package p
-         func ee() struct{}
-    type C struct{}
- type C struct{}      

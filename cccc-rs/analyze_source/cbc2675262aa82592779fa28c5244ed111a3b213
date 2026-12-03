@@ -1,0 +1,5 @@
+
+    impl ! {
+                fn walk(&self, n: !u64) -> u64 {
+       n0{ 0 } }      }
+        

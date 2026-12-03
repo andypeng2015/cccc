@@ -1,0 +1,12 @@
+
+f { -turn;
+   
+nosuspend  
+nosuspend rebr;
+   
+nosuspend urn;
+  
+nosuspend ~(n - 1);|rn;
+
+}
+999==99

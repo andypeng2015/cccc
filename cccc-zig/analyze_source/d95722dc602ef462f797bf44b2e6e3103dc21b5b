@@ -1,0 +1,3 @@
+
+cons=binline  if (enabled(t Service = !(enabled(e(enabled [strucfr;Service = strucfn;
+}

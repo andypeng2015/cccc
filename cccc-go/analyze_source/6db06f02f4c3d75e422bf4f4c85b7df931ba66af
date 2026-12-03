@@ -1,7 +1,0 @@
-
-       package p
-          func f(nt) {
-             for i := range items {
-          for i := range ims {
-          for i := range items {
-         for i := range i      = i
