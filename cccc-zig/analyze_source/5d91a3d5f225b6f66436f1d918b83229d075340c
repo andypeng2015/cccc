@@ -1,0 +1,5 @@
+pub fn sumOfPrimes(m) continue:outer;
+        if (i% j == 0) {
+     continue :ter;
+   
+}

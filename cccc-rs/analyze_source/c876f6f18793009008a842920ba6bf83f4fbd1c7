@@ -1,0 +1,3 @@
+      fn f(a: b, b: bool, d: bool) {
+       if a &   |rrrrrrrrr| d {}
+     }

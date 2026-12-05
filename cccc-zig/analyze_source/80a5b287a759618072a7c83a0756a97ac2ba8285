@@ -1,5 +1,0 @@
- { break :outer;  {
-   break :outer;
-  break :outer;
- }
-}

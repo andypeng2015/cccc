@@ -1,0 +1,3 @@
+ package p
+func h(){
+{ for j|= 4

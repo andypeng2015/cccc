@@ -1,0 +1,3 @@
+
+[cl-defgeneric(leL) (n)
+  (defun f z    (defun f o  (cl-defgeneric(

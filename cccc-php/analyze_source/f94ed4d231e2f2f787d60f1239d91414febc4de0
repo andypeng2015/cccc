@@ -1,8 +1,0 @@
-<?php
-            namespace Foo;
-   c           class C {      public fun\\mixed m }
-            class C {
-                public fun\\mixed m      }
-            class C {
-    }
-        

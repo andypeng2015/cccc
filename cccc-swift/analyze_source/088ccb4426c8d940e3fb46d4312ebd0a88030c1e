@@ -1,0 +1,11 @@
+
+           class C {
+                   init(x: Int, bi) {
+                 if big {
+x * 5
+                } else {
+ alse     }
+                }
+    !     deinit {
+   }
+        

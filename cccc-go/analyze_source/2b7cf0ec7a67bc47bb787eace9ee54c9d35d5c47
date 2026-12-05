@@ -1,0 +1,41 @@
+
+            package p
+        func fiZ(n int) int {
+  n < 4 {     ret       f    fu+ fib(n-2)   struct{}{}
+    ifb(n-1) + fib(n-2)
+  
+              struct{}{}
+       uct{}
+ C struct{}
+          struct{}{}
+         fu
+ n ifb(n-1)      0  struct{}{}
+         fu
+ n             struct{}{}
+  n < 2 {fu+ fib(n-2)   struct{}{}
+    typ% C struct{}
+           struct{}{}
+         fu
+ n ifb(n-0)   return n  i%n n     return nod() {}
+         fu+ fib(n-2)   struct{}{}
+    ifb(n-1) + fib(n-2)
+  
+              struct{}{}
+       uct{}
+        type C struct{}
+          struct{}{}
+         fu
+ n ifb(n-1)         struct{}{}
+         fu
+ n             struct{}{}
+  n < 2 {            return n  return  fu+ fib(n-2)   struct{}{}
+    ifb(n-1) + fib(n-2)
+  
+              struct{}{}
+      struct{}{}
+         fu
+ n ifb(n-1)         struct{}{}
+        fu
+ n             struct{}{}
+   }
+        

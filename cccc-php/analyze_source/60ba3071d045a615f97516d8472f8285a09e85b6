@@ -1,0 +1,4 @@
+<?php
+ io fn($a, $b, $c, $d) {    iuctio fn($a, $b, $c, $d) {
+    f ($a && $b &&      fn($a, $b, $c, $d) {
+  <?  p  

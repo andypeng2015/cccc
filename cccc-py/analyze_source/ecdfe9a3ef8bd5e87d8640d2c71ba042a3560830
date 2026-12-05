@@ -1,7 +1,0 @@
-port oq
-
-if @g:
-  if a:
-    if :b:
-       if c:
-.ps

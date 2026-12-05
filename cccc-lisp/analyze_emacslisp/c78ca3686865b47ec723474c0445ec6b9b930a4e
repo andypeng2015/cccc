@@ -1,0 +1,9 @@
+	   (?\s-
+ d f ?\s-  f ?\s-*  f ?\s)
+ d f ?\s-  f ?\s-* -p x)  ?\s- ?\s-p x)  ?\s- ?\s-n\s-
+ fp c ?\s?\sunun  ?\s)
+ ?\s-
+ ?y-
+(defun f ?\s)
+ ?\s/
+  

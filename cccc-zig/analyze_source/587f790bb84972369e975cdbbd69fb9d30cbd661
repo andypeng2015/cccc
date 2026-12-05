@@ -1,0 +1,5 @@
+
+fnc {
+    return, switch (value) {    0 => "one"
+       "",*        e,lse => "m2any",   }
+}

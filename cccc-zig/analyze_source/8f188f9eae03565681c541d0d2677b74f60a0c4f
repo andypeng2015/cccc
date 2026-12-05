@@ -1,6 +1,0 @@
-pimes(mau32) u3 {r: for (1,-max) |c| {
-       for (2..i) |j| {
- r: for (!r2,.max) |i| };
-  }
-
-}

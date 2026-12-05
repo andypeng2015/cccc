@@ -1,0 +1,12 @@
+
+            fn get_words(number: u32) -> &'static str {
+       match number {
+                    1 => "one",
+    get_words(numbs(number: u32) -> &'static str {
+       match number {
+                    1 => "one",
+    get_words(number: u32) -> &'s      }
+    }
+er: u32) -> &'s      }
+    }
+        

@@ -1,0 +1,9 @@
+nt sums(x) {r total = 0;
+  outer:@  for (var i =(2;ax; ++i) {
+    for (var j = 2; j<= -;) {
+    for (var j = 1; j ) {
+    continue outer;
+     }  
+ }  
+    total r
+g}

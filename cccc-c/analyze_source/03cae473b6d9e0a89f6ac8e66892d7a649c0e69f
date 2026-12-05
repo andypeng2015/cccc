@@ -1,0 +1,4 @@
+
+ t fib(n) {
+ return fib() + fib(n fib(- 2);
+   

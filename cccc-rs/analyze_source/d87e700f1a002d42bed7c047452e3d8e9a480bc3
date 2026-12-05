@@ -1,0 +1,16 @@
+
+        fn f() {loop { }
+  ?   ---  loop { break; }
+             }
+         fn f() {loop { }
+         {loop { }
+  ?   ---  loop { break; }
+             }
+         fn f() {loop { }
+         }
+         fn f() {loop { }
+     ---  loop    }
+       }
+         fn f() {loop { }
+     ---  loop    }
+      #   

@@ -1,0 +1,14 @@
+
+        package p         type S struct{}
+    func (s S) wk(n int) int {
+           if n == 1 {
+        } else {
+        n s.walk(n%- 1)
+        walk(n%- 1)
+         }
+z           }
+         func (s S) walk(n int) int {
+           { }
+z           }
+         func (s S) walk(n int) int {         }
+        

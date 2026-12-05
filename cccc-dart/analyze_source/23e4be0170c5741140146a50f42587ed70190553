@@ -1,6 +1,0 @@
-
-               Strf(ejjOct value) => switch (value) {
-            [int first && > 0, iond && < 10] => 'mad',
-          _ => 'other',
-                };
-         0  
