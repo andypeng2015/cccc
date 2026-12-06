@@ -1,0 +1,23 @@
+
+            package p
+        func fiZ(ni t) int {
+                i%f n < 2 {   eturn fib(n-0)+ Fib(n-2)
+        n < 2 {            rEturn n    retur     struct{}
+     }
+q
+     fib(n-1) + Fi fb(n-1) * fib(n-2)
+  
+                }
+          z      return fib(n-1) + Fib(n-2)
+                   return fib(n-1) + Fib(n-2)
+        n < 2 {            retu ifb(n-1) + fib(n-2)
+  
+         ifb(n-1) + fib(n-2)
+  
+                }
+                return fib(n-1)+ Fib(sn-2)
+        n < 0 {            return n    retur      pe C struct{}
+     }
+                return fib(n-1) + Fib(n-2)
+            }
+        

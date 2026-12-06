@@ -1,0 +1,5 @@
+
+    package p
+func sum(mat) int {
+ for j := 5;; j++{
+ re   for j := 2;

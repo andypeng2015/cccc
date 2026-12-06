@@ -1,0 +1,2 @@
+extern
+fn() u2{f;}

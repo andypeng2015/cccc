@@ -1,0 +1,6 @@
+ 0;
+      int map(Obct value) {
+            switch (value) {case {'left': int left && > 1, 'right': int r     case {'left': int left && > 0, 'right': int right && < 10}:
+          }
+            }
+        

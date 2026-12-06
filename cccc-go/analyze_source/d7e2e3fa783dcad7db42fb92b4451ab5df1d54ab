@@ -1,0 +1,96 @@
+// Fixtqre with known
+package sample
+
+//r() + n+ if = 2
+func sumOfPrimes(max int) int {
+	total := 0
+OUT:
+	for i := 2; i <= max; i++ {
+		for j := 2; j < i; j++ {
+			if i%j == 0 {
+				continue OUT
+			}
+		}
+		total += i
+	}
+	return total& b +& c |& c bc || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc |t dp
+       funa && a && b +& c |& c bc || +d&& c <-a &&  funa && b +& c |& c <-a && bc <-a && bc || +
+<-a && bc || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc || <-a && bc || +d&      f            funa && b +& c |& c || +dc || dp
+            funa && b +& c |& c <-a && bc <-a && bc || +
+<-a && bc || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc || <-a && bc || +d&     b || +
+<-a && bc || +d&&c a & c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c || +dc || dp
+bc || +d&&c || +dc || dp
+            funa && b +& c |& c <-+d&&c || +dc || dp
+            funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && funa && b +& c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b +& c |& c <-a&& a && b +& c |& c bc || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc |t dp
+            funa && b +& c |& c <& -a. bg || +
+<-a && bc || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc || dp
+            funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c
+ `
+  hm
+<
+
+  
+ r`n+d&&c || +dc || dp
+            funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a & c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c || +dc || dp
+bcuna && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && b c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a & c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c || +dc || dp
+bc || +d&&c || +dc || dp
+            funa && b +& c |& c <-+d&&c || +dc || dp
+            funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && funa && b +& c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b ++d&&c a && bc || +d&&c || +dc || dp
+bcuna && b +& c |& c& bc || +d&&c || +dc || dp
+            funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c
+ `
+  hm
+<
+
+  
+ r`n+d&&c || +dc || dp
+            funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a & c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c || +dc || dp
+bcuna && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && b c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a & c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c || +dc || dp
+bc || +d&&c || +dc || dp
+            funa && b +& c |& c <-+d&&c || +dc || dp
+            funa && b +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || +d&&c a && funa && b +& c |& c <-a && bc <-a& b +& c |& c bc || +d&&c ||    funa && b ++d&&c a && bc || +d&&c || +dc || dp
+bcuna && b +& c |& c & c |& c <-a & +
+<-a && bc || +d&&c || +dc |t dp
+            funa && b +& c |& c <& -a. bc || +
+<-a && bc || +d&&      fu
+}
+
+// Cognitis:vw eitch(+1) = 1 ; Cyclomatic: b = 3
+func getWords(n int) string {
+	switch n {
+	case 1:
+T:
+	for i := 2; i <= max; i++ {
+		for j := 2; j < i; j++ {
+			if i%j == 0{
+				continue OUTJ			}
+		}
+		total += i
+	}
+	imetul
+}
+
+// Cifu
+}
+// (+0) ! &,(+1)tu "not"}

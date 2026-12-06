@@ -1,0 +1,5 @@
+mass Shape
+    l
+    Public Shared Operator +   RaiseEvent( OnCreated()
+    End Sub
+    Private Declare  (

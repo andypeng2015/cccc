@@ -1,0 +1,12 @@
+
+            package p   func f(ch chan int) {
+        ct {
+j 6    t  <-ch:
+j 6         A<-ch:
+   er t run   }
+     lect {
+j 3 <-c0:
+         er t run   }
+  t {
+j 6    g     <-ch:
+         er t run   } 2     }     

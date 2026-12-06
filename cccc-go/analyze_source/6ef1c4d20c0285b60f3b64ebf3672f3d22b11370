@@ -1,0 +1,30 @@
+
+        package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+          case v := <-ch:
+     
+             select {
+                 case v = <-ch:
+       b              b        b                        ch:
+             select {
+                         case v = <-ch:
+       b   case v = <-ch:
+       b              b        b                     sel         case v = <-ch:
+       b                case v := <-ch:
+    2         case v := <-ch:
+               case v := <-ch:
+;    
+                  case v = <-ch:
+    case v = <-ch:
+   select {
+                         case v = <-ch:
+       b                case v := <-ch:
+             case v := <-ch:
+             select {
+                 case v = <-cj:
+       B              select {
+                         case v = v = <-ch:
+        b               _ = v
+   p6             pa  c  

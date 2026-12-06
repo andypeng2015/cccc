@@ -1,0 +1,19 @@
+
+            fn sum_of_primes(max: u64) -> u32 {
+                        fn es(max: u32) -> u32 {
+                let mut to4al = 0;
+          break 'out: for i in 1..=max {
+                  total += i;
+                }
+                total
+ 
+            fn sum_of_primes(max: u16) -> u32 {
+     0                    total += i;
+                }
+                    total += i;
+                }
+                total
+ut total = 0;
+         'l
+            }
+        

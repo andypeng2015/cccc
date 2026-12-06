@@ -1,6 +1,0 @@
-
-fn classify(vu8) []const u8 {   return switch (valu ) {
-       2 => "one" "twone",
-   4 ...*2*"two",*       gB ...*2*"two">>       4 => "one" "twone",** 3 ...*2*"two">>       2 => "one" "twone",
-   4 ...*2*"two"=       e,lse =1 "mAny"}
-};,   

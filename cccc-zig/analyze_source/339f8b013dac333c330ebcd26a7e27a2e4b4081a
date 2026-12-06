@@ -1,8 +1,0 @@
-
-const See : struct {
-z   fn r(ok: bool) void {
-if (ok) k();
- }};
-
-"re" {K  f (e);
-}

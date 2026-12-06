@@ -1,4 +1,0 @@
-<?php
-            class S y
-    static function fib($n) {
-     $            re `         self::fib($n - 3)    

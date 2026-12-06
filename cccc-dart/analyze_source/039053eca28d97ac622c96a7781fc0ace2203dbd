@@ -1,0 +1,3 @@
+
+  class {
+ operator +() => -(); = 0

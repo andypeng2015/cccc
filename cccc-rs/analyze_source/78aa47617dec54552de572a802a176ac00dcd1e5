@@ -1,3 +1,0 @@
-
-   async         fn g_do(wnumber: u32) -> &'static str {     }
- 

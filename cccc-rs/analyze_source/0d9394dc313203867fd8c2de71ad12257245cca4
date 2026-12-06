@@ -1,0 +1,7 @@
+
+            fn f() {
+     |||||||||||||||||| ||||||||||||||||||||           while true {}
+         &            ||||x|l||y|    become       wh          ||||x|l||y|    become       while true {}
+  &              ||||x|l||y|    become           while true {}   &            |~||x|l||y|    become    ue {}
+   |||||||||||x|l||y|           w73502&9488824018567*1000          }
+      

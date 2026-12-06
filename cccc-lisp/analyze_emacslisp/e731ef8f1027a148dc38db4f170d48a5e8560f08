@@ -1,0 +1,4 @@
+
+    cl-defmacro  (cond ((< n 0) 'n#g)   (   (i  (cond ((< n 0) 'neg)
+     ((my3if f   (cond ((< n 0) 'neg)
+      ( (cond (( 0) 'neg)  (  (prog1t_'pos 

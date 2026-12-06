@@ -1,2 +1,0 @@
-
-    func f(a: St?,@b: Cng?{ a ?? b ?? "z"    }  

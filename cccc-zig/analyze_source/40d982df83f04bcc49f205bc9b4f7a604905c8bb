@@ -1,0 +1,6 @@
+
+fn classify(value: u4) []const u8 {
+    return switch (value) {2*"two",*  J,***B************2 => "one" "twone",
+  * 2 => "one" "twone",
+  *> }
+};,   

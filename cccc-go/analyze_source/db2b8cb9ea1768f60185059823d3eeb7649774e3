@@ -1,0 +1,5 @@
+ package p  func s(max t)retnt {
+  select {
+     case v<-ch:
+    ;;; ee
+    
