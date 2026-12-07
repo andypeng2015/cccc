@@ -1,0 +1,8 @@
+
+fn walk(n: u32) u32 {
+return walk( - 1);
+}
+
+fn scan(iu8) void  
+   {our: for (tems) |_| {    break :o;  }
+}

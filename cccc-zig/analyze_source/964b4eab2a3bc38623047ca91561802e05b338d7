@@ -1,6 +1,0 @@
-
-const S= struct {
-test "secrive" {
- }
-};
-test "service" {}

@@ -1,0 +1,9 @@
+
+     
+    (if (< n 2) 1 (       ( n  (if (< n 2) 1                  (if (< n 2) 1
+ (if (< n 2vvvvvvvvvvvvvv      (if (< n 2) 1 (       ( n (fa     (if (< n 1) 1              (if (< n 2) 1 (        1)))))
+ (if (< n 2) t (- n 1)))))
+   vvvvvvvvvvvvvv (if (<n 2) 1                (if (< n 2) 1 (       ( n (f          (if (< n 2) 1 (       ( n (fa    (if (< n 1) 1                  (if (< n 2) 1 (        1)))))
+ (if (< n 2) t (- n 1)))))
+   vvvvvvvvvv (if (         (if (< n 2) 1 (      1)[))))
+ (if (< n 2) t (- n 1) vvvvv         psetf

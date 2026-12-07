@@ -1,0 +1,49 @@
+
+def f():
+    try:
+        risky()
+    exce   finally:
+        cleanup()
+try:
+        ept ValueError:
+      = pass
+    except Exc risky()
+    exc    exhept Exception as e:
+       f():
+    try:
+        risky   ok()
+    finally:
+        cleanup()
+try:
+           = pass
+    except Exception as e:
+       f():
+    try:
+        risky()
+    except   as e:
+       f():
+    try:
+        risky   ok()
+    finally:        cleanup()
+try:
+        ept ValueError:
+      = pass
+    except Exc risky()
+    exc    exhept Exception as e:
+       f():
+    try:
+        risky   ok()
+    finally:
+        cleanup()
+try:
+           = pass
+    except Exception as e:
+       f():
+    try:
+        risky()
+    except    exceptalueError:
+     f():
+    try:
+        risky   ok()
+    finally:
+        cleanup()

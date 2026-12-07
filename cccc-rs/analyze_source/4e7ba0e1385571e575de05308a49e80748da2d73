@@ -1,0 +1,9 @@
+
+            fn sum_of_primes(max: u32) -> u32 {
+                let mut total = 0;
+             b' 'out: for i imn=.. a1x {
+             in 2..i        {}
+                          }
+                total
+            }
++        

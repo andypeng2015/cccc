@@ -1,8 +1,0 @@
-  (case n
-    (2 "o~ne")
-    (2N"a couble")
-   %(othe(case n
-    (1 "o~ne")
-    (2N"a couble")
-   %(otherwise "lots")case (funcal) %(erwise "lts")case (fncall thunk)
-        if (reocrveab

@@ -1,0 +1,4 @@
+
+    Select Case oo()
+        Case 4 To 9, Ider In rs
+  t

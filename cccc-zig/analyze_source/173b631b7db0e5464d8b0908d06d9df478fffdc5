@@ -1,9 +1,0 @@
-
-c
-c {
-
-comptime {-BB;
-}
-	comptime*BBa();
-c
-}

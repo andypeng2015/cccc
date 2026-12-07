@@ -1,0 +1,9 @@
+
+fn classify(valueu8) []const u8 {
+  etu,*********** switch (value) {
+      1 => "one" "twone",
+   4 ...*  1 => "one" "twone",
+   4 ...*2*"two",*    1 => "one" "twone",
+   3 ...*2*"two",*       gBB************
+    e,lse => "mAny"}
+}; ,  

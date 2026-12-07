@@ -1,0 +1,11 @@
+ 
+           Lis   ~     " j     class C4 {
+              C() {}
+              factory C.() => C();                  luemed() => C()
+  ;            factory C.oamez C();{}
+            > C();
+   => C();
+      C();{}
+              factory C.named() => C(d() => C();
+}
+               

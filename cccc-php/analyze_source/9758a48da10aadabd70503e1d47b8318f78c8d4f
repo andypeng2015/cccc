@@ -1,7 +1,0 @@
-''''''<?php
-            function f($ foreach ($items as &i)       foreach ($items as $i) on f($a, $im
-              $ foreach ($items as &i) {
-
-$ foreach ($it_qs as &?i) {
-  }
-        

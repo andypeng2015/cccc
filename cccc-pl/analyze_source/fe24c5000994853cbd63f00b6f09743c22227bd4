@@ -1,5 +1,0 @@
-
-s_ sort { m return sort {$a? -1 : 2 n sort {@ $aoper;
- }
- ($x); }
-} @_;

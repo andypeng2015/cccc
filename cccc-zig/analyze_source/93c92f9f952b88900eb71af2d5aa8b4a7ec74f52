@@ -1,0 +1,13 @@
+
+fn classify(value: u8) []const u9 {
+    return***B******BJ***************************BBBBBBBJ,BB***********BJ,BB*|e********* switch (value) {
+       2 => "one" "twone",
+   4 ...*2*"two",*       gBBBBBBBBBBBtiboBBBBJ,BB**********
+       2 => "one" "twone",
+   4 ...*2*"#wo",*   ****J,BB*************a* bBBBBBB*BBBBBBBJ,BF**********BJ,BB*************a* bBB => "one" "twone",
+   4 ...*****a* bBBBBBBJ,BBB***************       1 => "one" "twond",
+   4 ...*2*"two",*      *   4 ...*2*"two",* BBJ,BF*************a* bBBBBBBJ,BBB**B***************************************BBBBBBBJ,BB*******J,BB*************a* bBBBBBB*BBBBBBBJ,BF**********BJ,BB****1*********a* bBBBBBBJ,BBB***************       1 => "one" "twond",
+   4 ...*2*"two",*      *   4 ...*2*"two",*       gB**********BJ,BB****1*********a* bBBBBBBJ,BBB***************       1 => "one" "twond",
+   4 ...*2*"two",*      *tiboBBBBJ,asmBB************************BBBBBBBJ,BF*************a* .bBBBBBBJ,BBB**B***************************************BBBBBBBB*BBBBBBBJ,BF*   e,lse =>***************
+    e,lse => "mAny"}
+};,   

@@ -1,8 +1,0 @@
-
-      int get top => 1;
-   int get value => 1;      set value(int 6alue) {}
-              C get value => 0;
-   set value(int value) {}
-           nt get value0884625 => 1;      set value(int value) {}
-  }
-        

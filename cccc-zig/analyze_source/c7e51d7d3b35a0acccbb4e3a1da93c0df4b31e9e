@@ -1,0 +1,54 @@
+
+consce = struct {
+ }
+t Servicetesttruct {
+    fn run(ok: bool)   if (enbool)   if (enabled())       if (enabled()) work();
+}
+esttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+ttonsce = struct {
+ }
+t Servicetesttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+esttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+      if (enabled()) work();
+}
+esttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+t c{
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+t csttruct {
+ fn run(ok: bool)   if (enbool)   if (enabled())       if (enabled()) wo;
+}
+esttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+ttons {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+esttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+      if (enabled()) work();
+}
+esttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+t c{
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+t csttruct {
+    fn run(ok: bool)   if (e)       if (enabled()) work();
+}
+esttruct {
+   fn run(ok: bool)   if (e)       if (enabled()) work();
+}
+esttruct {
+    fn run(ok: bool)   if (enabled())       if (enabled()) work();
+}
+t c
+omptS

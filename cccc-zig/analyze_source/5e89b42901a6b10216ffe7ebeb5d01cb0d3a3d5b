@@ -1,5 +1,0 @@
-
-comptime {
- BBBBB();BB;BBBBBRBBB();BB;BBBBBBBB();
-BBBBBBBRB();BBBBB;B();a;
-}

@@ -1,0 +1,18 @@
+
+       package p
+         func f(a, b bool) {
+      U     if a {
+            } else if b {
+     } else {FFFFFFFFFFFFF     }
+  
+          e if b {
+      } else {
+}
+     if a {
+         } else {
+        FFFFFFFF     }
+  
+        e if b {
+           } else {
+           FFGFF }
+        

@@ -1,1 +1,0 @@
-asy <> (a && b ? "both" : "not");

@@ -1,0 +1,3 @@
+
+def this() = ts()
+  def  this=this(1)}

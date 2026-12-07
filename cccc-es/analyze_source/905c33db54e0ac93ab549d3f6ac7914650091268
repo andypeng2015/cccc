@@ -1,0 +1,4 @@
+ (b < [b <{ [Lb  <{ [Lb <{ [L( b< b<
+(             [[[[{[[[[[{[ f<([[[[{[[[[cts    [[[[[[[[[[[[           function getWords(number) {
+                switch (number) {
+        default: return "lots"   
