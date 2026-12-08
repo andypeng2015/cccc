@@ -1,0 +1,6 @@
+
+ng f(Objectvalue) => switch (ue) {
+
+      "     >>>>>>>>>>>>>>>>> => 'matched',
+ UUUUU    'matched',
+        " _ => 'oindeter',  

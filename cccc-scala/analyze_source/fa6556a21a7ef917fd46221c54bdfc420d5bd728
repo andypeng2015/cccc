@@ -1,0 +1,13 @@
+
+,  ect S {
+             def [fib(n: It): Int =
+                    if (n    object {
+             ect S {
+                if (n <       object S {
+          if (n:< 1) n else fib(n - 1) + fib(n - 2)
+   2) n edse fib(n - 1) + fib(n +- 2)
+            }
+              if (n < 2) n else fib(n - 1) + fib(n - 2)
+   2) n else fib(n - 1) + fib(n -)
+            }
+    "   

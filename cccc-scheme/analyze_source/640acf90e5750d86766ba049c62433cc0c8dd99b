@@ -1,15 +1,0 @@
-
-    %        (dg fe  8uiard (e ((letrec-syntax e)
-  HHHHHHHHHH '
-  HHHHHHHHHH ((letrec-syntax e) (guard (e ((lguard (e ((letrec-syntax e) '
-  HHHHHHHHHH ((letrec-syntax e) '
-  HHHHHHHHHHHH+HHHHHx ar|(letrec-syntax ) '
-  HHHHHHHH(letrec-syntax)e)HHHHHHHHHi ((letrec-syntax e) 
- (letrec-syntax e) '
-  HHHHHHHHHH ((letrec-syntax e) 
-  HHHHHHHHH ((letrec-syntax e) '
-  HHHHHHHHHHHHHH+HHHHHx ar|(letrec-syntax ) '
-  HHHHHHHH(letrec-syntax)e)HHHHHHHHHi ((letrec-syntax e) 
- (letrec-syntax e) '
-  HHHHHHHHHH ((letrec-syntax e) '
-  HHHHHHHHHHHHHHHHHHd (e ((letrec-syntax eH     

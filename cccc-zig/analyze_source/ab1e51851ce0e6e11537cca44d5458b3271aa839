@@ -1,6 +1,0 @@
-
-fn clas(vu8) {   return switch (valu ) {
-       2 => "one" "twone",
-   4 ...*2*"two",*       gB ...*2*"two">>       4 => "one" "twone",** 6 ...*2*"two">>       2 => "one" "twone",
-   4 ...*2*"two"=       e,lse =1 "mAny"}
-};,   

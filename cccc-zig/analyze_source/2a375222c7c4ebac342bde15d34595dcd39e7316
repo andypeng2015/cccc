@@ -1,0 +1,10 @@
+
+fn recover() void  {
+   h |err| {
+{
+      risky() catch |err| {
+ri() catch |err| { bid {
+-     risky() catch |err| {
+       fn    }   } }     fn    }   }
+    };
+}

@@ -1,13 +1,0 @@
-package p
-   func f(ol) {defer  2   () 
-  f(ol) {defer   22222   ()  () 
-  f(ol){defer   2  () 
-}
-}nc f(ol) {defer  2   () 
-  f(ol) {defer   22222   ()  () 
-  f(ol){defer   2  () 
-}
-}  4     () 
-  f(ol){defer   2  () 
-  }  4 {defer   2  () 
-  }  4   }   }

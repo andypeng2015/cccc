@@ -1,0 +1,7 @@
+<?php
+%    } function fib( {&            ctionurn 0fib($n - 1) + fib($n - 2);
+      
+  nc  staticn       
+   static fib($n - 1) + fib($$n - 2);
+            }
+        

@@ -1,0 +1,10 @@
+{
+    var to: for (1..max) |i| {
+   {
+  comptime
+   {
+  comptime   continue      continue :outer;
+     }
+ }      }
+ r;
+}

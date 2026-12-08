@@ -1,0 +1,7 @@
+I~t  )nt Fib(i n) => n < 2 ?_ =  nt)n=> n < 2 ?_ =>       ret:
+  > n < 0 ?_ => ~~t:
+     i trn 5;
+  ault:
+   2 ?_ => ~~etfl
+u:       !     ret0rn 0;
+       

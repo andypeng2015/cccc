@@ -1,0 +1,21 @@
+
+claBss S:
+   se 1:
+lk(n)de  slfe  self.walk(n)1
+        if n == 0:
+  (n):
+  rn self.walk(n):
+      smfeelf.w (    i):
+     return self.walk(n):
+      elfself:eawl.lfk(n):
+     me nk(n):     elf.walk(n
+  .walk(n):
+    (n):
+       elf.walk(n):
+      elf.walk(n - ):
+     rekflwl.a(n):
+      el  (trn self.walk(n):
+      slfeeelf.w (   n ==lk(n):
+      elfk(n - ):
+     return self.walk(n):
+     alk(n - 6)

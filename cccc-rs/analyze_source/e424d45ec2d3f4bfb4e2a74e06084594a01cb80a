@@ -1,0 +1,8 @@
+  fn f() {
+     ||||||if a {} ||if a {} else if b {(/*ERROR*/)} else {}
+        }
+   
+        fn f() {
+     ||||||if a {} else if b {} else {}
+        }
+        

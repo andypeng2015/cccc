@@ -1,8 +1,0 @@
-        package p
-   func fib(n int) int {
-       if n < 2{
-   tn fib(n-1) + fib(-2)_ (n,-4)
-   0r
-   }
-      }
-        

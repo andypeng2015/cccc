@@ -1,0 +1,6 @@
+
+   package p  func f(ch  it) {
+  select {      case v <-ch:
+ 0      c f
+   +   0    } }
+      

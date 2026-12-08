@@ -1,0 +1,10 @@
+pub fn sumOfPrimes(mmx: u32) u32{
+0;
+er: for (2..max) |i| {{
+           if (i % j == 0) {
+        continue :outer;
+ ^    1 }
+  align }
+   }
+  
+}

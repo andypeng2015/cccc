@@ -1,0 +1,45 @@
+
+   t S {
+                ope         struct S{
+ ass F {
+     perato        i  (a) { }";     }
+            };
+            S::opr int() {
+           conseque(a) { ;}
+           ator const char *() {
+                 f  i  (a) { }
+                 stn     r    }
+             operator bool() const {
+ ass Foo {
+                vf  i  (a) { }";
+        }
+            };
+       fo (a) { }
+        f  i  (a) { }
+                 stn     r    }
+             operator bool() const {
+ ass Foo {
+                vf  i  (a) { }";
+        }
+            };
+       fo (a) { }
+        t() {
+           conseque(a) { }
+                return 0;
+ +          }
+        }
+            };
+            S::operator inft(a  i) { }
+              t() 
+ {           t() {
+           conseque(a) { }
+                return 0;
+ +          }
+        }
+            };
+            S::operator inft(a  i) { }
+              t() 
+ {         e(a) { }
+ 
+ +          }
+        

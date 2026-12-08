@@ -1,4 +1,0 @@
-urn switch (value) {
-   1 => "o" "twone",
-4...*2*"",  
-}
