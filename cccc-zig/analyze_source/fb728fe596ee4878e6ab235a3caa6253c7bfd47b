@@ -1,6 +1,0 @@
- u {
- BBBBBBBB,B| {
-   break :r;
-    break :outer;
-  }
-}

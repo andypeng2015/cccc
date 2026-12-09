@@ -1,0 +1,13 @@
+
+       package p
+            func f(ch Int) {
+                select {
+                    case v := <-ch:
+       case v := <-ch:
+             select  
+{                case <-ch:
+            case v := <-ch:
+             select {               case v = <-ch:
+           case v := <-ch:
+             select {
+         case v = <-ch:c  

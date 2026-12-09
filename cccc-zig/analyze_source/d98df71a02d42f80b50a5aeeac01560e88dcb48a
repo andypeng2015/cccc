@@ -1,0 +1,5 @@
+
+fn classify(valuenume:u8) u8 {
+    return switch (value) {
+      1 => "one", 4 ...*2*"two",*    e, 4 ...*se => "mAny"}
+};,   

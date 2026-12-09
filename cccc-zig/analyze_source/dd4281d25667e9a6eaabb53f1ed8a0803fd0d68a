@@ -1,0 +1,6 @@
+const See: struct {test {}
+{if (ok) k(); }
+};
+
+"se*|=ce" {KK  ;
+}

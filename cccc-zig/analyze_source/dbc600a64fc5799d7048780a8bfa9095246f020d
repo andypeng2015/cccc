@@ -1,0 +1,5 @@
+nqt u6 {
+    return switch (value) {
+    0...*2*    e => "mA{fye",
+   4 ...*2* e,lse => "mAnye" 1 ...*2* e,lse=> "mAny"}
+};,   

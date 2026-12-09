@@ -1,6 +1,0 @@
-
- package p func fib(ni)nt {
-    1 {
-      urn fib(n-1) + fib(n)
-   }
-       fib(n-2) + fib(2)     }    

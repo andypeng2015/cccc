@@ -1,0 +1,13 @@
+           fn f() {
+        [test]-         wh {}
+      
+        }
+
+            fn f() {
+        [test]-         while true {}
+     }
+
+            fn f() {
+        [test]-         while true {}
+        }
+        

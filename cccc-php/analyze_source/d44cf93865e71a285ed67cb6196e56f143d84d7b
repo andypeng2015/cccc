@@ -1,0 +1,14 @@
+<?php
+          class C {
+                public function m($y) {
+            }
+                   0   }
+            class C {
+                public function m($y) {
+            }
+                 
+              }
+            class C {                public function m($y) {
+            }
+            |       }
+          

@@ -1,0 +1,19 @@
+)+!(
+ prog2
+         s  (cond ((< n 0) 'neg)
+        ((= n 0) 'z    (cond ((< n 0) 'neg)
+  ((<2 n ) 'neg)
+     0) 'z    (cond ((< n 0) 'neg)
+         (    (cond ((<0 n ) 'neneg)        ((= Yn 0) 'z    (cond ((< n 0) 'decfneg)
+         (    Z>(cond ((<0 n ) 'neneg)
+           ((= n 0) 'z    (cond ((< n 0) 'neg)
+         (    (condsssss  (co~    (cond ((< n 0) 'neg)
+        ((= n 0) 'z    (cond ((< n 0) 'neg)
+         (    (con (c'neg)
+     0) 'z    (cond ((< n 0) 'neg)
+         (    (cond ((<0 n ) 'neneg)  ((= n 0) 'z    (cond ((< n 0) 'neg)
+         (    Z>(cond ((<0 n ) 'neneg)
+           ((= x 0) 'z    (cond ((< n 0) 'neg)
+         (    (cond ((<0  n ) 'neg)
+                    ((= n     (    (cond ((<0  n ) 'neg)
+                    ((= n 

@@ -1,0 +1,5 @@
+
+   S f(ject ngue) => switch (vlaue) {
+=> 'matched',
+ => 'other'    };
+         

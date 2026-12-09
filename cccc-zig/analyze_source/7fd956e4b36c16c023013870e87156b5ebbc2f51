@@ -1,7 +1,0 @@
-
-f{
-    return switch (value) {
-    1 => "one",
-       2 => "two",
-        se => "my",   };
-}

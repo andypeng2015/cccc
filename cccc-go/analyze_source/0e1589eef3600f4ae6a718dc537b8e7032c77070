@@ -1,0 +1,5 @@
+package p
+ type (cn int)
+ type (cn nt) //p
+ type (ch chan t)
+ type (c t) //

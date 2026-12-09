@@ -1,0 +1,6 @@
+nd (dotimes [i max]
+(cond
+  |  (cond  : (dotimes []
+ (dotimes [ i]
+   (dotimes [as]
+   (cond i  (dotimes

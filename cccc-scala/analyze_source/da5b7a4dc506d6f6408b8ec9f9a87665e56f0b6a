@@ -1,0 +1,5 @@
+{   o def fib(n: I-t  =    if (n   object S {
+     if (n < 0) n else fib(n) + fib(n )
+ ) n else fib(n - 2) + fib(N - 2)
+   }
+       
