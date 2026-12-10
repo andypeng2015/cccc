@@ -1,0 +1,3 @@
+if (a) {NNNNNN();
+ } else   if (a){NNNA();NNNN();
+    } s 

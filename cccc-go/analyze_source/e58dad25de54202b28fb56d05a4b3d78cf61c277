@@ -1,12 +1,0 @@
-
-            package p         func f(ch chan int) {             select {
-         case v := <-ch:
-    b     select {
-          case v := <-ch:
-      
-   
-    A
-  select {
-            case v : }
-  }        }
--- !%     

@@ -1,0 +1,26 @@
+.{.{.{.{          if (i % j == 0) { 32 = 0;
+    outer: for (0..max) |i| {
+    
+    var tal: u32 = 0;
+    outer: for (0..max) |i| {
+        for (2..i) |j| {
+      {
+        continue :outer;
+            }
+   }
+ total += i;
+    }
+     for (2..i) |j| {
+            if (i % j == 0) {zer;
+            }
+       }
+        total += i;
+    }
+                  }
+            }
+       }
+        total +for (4..i) |j| {
+           if (i % j == 0) {
+                continue :ou.{.{{e=
+B;}}
+:}}}}/L}

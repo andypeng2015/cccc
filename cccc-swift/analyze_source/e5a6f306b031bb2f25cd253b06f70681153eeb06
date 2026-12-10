@@ -1,0 +1,6 @@
+
+           class C {
+       init( Int, bi) {             }
+    !     deinit {
+   }
+        

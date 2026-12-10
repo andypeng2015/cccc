@@ -1,6 +1,0 @@
-
-def f(x, p):
-tr match x:
-        case _ if p:#  bnexp:
-        case _ ,if lx:
-        case _ if p:

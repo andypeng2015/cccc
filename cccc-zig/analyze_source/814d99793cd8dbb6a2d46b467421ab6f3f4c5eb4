@@ -1,0 +1,6 @@
+imeo {
+    return (a and b and c) or (k orelse f and b and c) or (fack);
+}
+meol {
+ (a and b and c) or (k orelse fda and b and c) or (fack);
+}

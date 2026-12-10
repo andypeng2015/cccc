@@ -1,7 +1,0 @@
-
-f{
-    return switch (vue) {
-    1 => "one",
-       2 => "two",
-        se => "my",  };
-}

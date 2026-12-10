@@ -1,0 +1,8 @@
+<?php
+     ! ~     function f($a, $b) 
+         U      if ($a) {
+                } elseif ($b) {
+       U     } elseif ($b) {
+     -  ) } elseif ($b) {
+(       
+ {            

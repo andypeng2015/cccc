@@ -1,0 +1,5 @@
+
+      fn free() {}
+        impl C { fn met(&self) {} }
+          impl C { fn method(&self) {} }
+            fn h() { a = |x: u10| x + 1; }  

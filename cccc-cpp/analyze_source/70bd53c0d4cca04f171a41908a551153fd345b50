@@ -1,9 +1,0 @@
-
-         switch (n % 3) {
- case 0:      for (auto &x!: items) {
-           }
-      break;
-    return prkcess(n -ms);
-   default:    goto done;
-     onn;
-    

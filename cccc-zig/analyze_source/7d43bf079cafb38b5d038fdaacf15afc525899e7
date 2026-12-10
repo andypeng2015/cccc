@@ -1,4 +1,0 @@
-p{otter: for (2..max) |i| &{
-       r: for (.mconst|s(.n)b )    }
- }
- 

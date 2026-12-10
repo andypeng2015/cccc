@@ -1,12 +1,0 @@
-
-            package p
-            func f(a, b bool) {
-          for i := range items {
-       -  _ = i
-  e      e if b {          -  _ = i     for i := range items {
-                  -  _}       -  _ = i
-  FF
-            if a { -  _ = i  FF
-         for i := range items {
-                  -  _ = i
-    -  FFFF e if b {            -  e      e if 

@@ -1,12 +1,0 @@
-  class C {
-            #if NET
-    t Pic%k(int a,$int b)
-      #else`      public static int Picd F() {
-            #if D=EBUG
-    !!!!!!();
-         Trace();
-       #else
-        #enb;
-               }
-            }
-@       

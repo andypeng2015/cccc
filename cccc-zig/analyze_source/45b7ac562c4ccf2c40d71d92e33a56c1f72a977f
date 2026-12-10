@@ -1,7 +1,0 @@
-struct {
-    fn (kool)   r();//
-}
-=struct {
-  fn (ok: boom)  r();//
-}
-t Servi

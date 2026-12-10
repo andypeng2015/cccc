@@ -1,0 +1,28 @@
+
+
+#t  !(letfn [e  []
+gn f []
+#t  fn  f
+#t  d]
+#t  !(letfn [n f []
+#t  d -defn f []
+ ]
+#t  !(letfn [e     fn f []
+fn#f []
+#fn f []
+ -let
+#t  d]
+#t  !(letfn [e    f
+ []
+#t   d](letfn [e  f []
+#t  fn f []
+#t et*^ []
+#  d -
+#t  d]
+#t  !(letfn [e  -f f []
+#  ]
+#t  !(letfn [e     []
+'fn f []
+#t  fn f []
+ -l]
+e     fn  !(letfn [e   efn f [*^!3 ^!0 +

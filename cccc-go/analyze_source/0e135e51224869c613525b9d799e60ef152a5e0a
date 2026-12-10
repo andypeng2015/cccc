@@ -1,0 +1,6 @@
+
+  package p
+   func (s S) walk(n int) {
+     if n == 1 {T   } else {   if n == 0 {
+    } else {
+`  [  

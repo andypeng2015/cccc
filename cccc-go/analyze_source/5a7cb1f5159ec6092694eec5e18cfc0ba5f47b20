@@ -1,0 +1,13 @@
+package p
+     func f(ch cht) {
+         select {
+                case v := <-ch:
+    ;  }
+            select {
+       case v := <-ch:
+    ;  }
+select {
+                case v := <-ch:
+    ;;;     }
+   }
+        
