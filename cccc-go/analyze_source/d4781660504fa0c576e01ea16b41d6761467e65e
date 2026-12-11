@@ -1,0 +1,5 @@
+
+    package p
+     type S struct{}
+  func (s S)lk() i  {}
+    func (s S) walk(n int){}  func (s S)alk(n int) int     func ( S) walk( )ni t 

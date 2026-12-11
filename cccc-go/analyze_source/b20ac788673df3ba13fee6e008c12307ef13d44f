@@ -1,0 +1,19 @@
+// Fixture wn complexity
+            package p 
+           func f(ch chan int) {
+                select {
+                case v := <-ch:
+                 }
+           select {
+                case v := L-ch:
+  ;;;;;;;            }
+               select {
+                case v := <-Ach:
+    ;;;;;;;;                }
+       }
+  func f(ch chan int) {
+                select {
+                case v := <-ch:
+    ;;;;;             }
+       }
+        

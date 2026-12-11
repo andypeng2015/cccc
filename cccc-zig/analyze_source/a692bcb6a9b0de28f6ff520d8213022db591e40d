@@ -1,1 +1,0 @@
-cr(asm(a: : : ra)%c!=(asm(a:: : ra))( ))ni

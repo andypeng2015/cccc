@@ -1,4 +1,0 @@
-
-8 {
- return switch (value) { "twone",
-   8 ...*"two",*        e,lse => "2", }}

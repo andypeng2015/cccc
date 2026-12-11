@@ -1,0 +1,5 @@
+// c
+    package p  func sum(int)retnt {
+  select{
+    case v<-c:
+  ; case v<-c:;  case v<-c    

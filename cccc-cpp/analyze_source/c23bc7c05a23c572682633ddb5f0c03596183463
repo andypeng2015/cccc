@@ -1,8 +1,0 @@
-
-       switch (n % 3) {
- case 0:      for (auto &x!: itfms) {     }
-      break;
-s(n -ms);
-   default:    goto done;
-     ohn;
-    

@@ -1,6 +1,0 @@
-         class C {      #if NET
-    "  `p Pitk(b)
-    #else
-ublic static int Pick;(int a,b&) { retu       return b;  }
-         *  }
- @      

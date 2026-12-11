@@ -1,0 +1,11 @@
+
+pub fn sumOPr(max: u16) u32 {
+    vter: for (2..max) |i| {
+     2 = 0;
+    outer: for (2..mx) |i| {
+       o0uter: for (2..max) |i| {
+     2 = 0;
+    outer: for  } }
+        tota  }
+ e u nt~total;
+}

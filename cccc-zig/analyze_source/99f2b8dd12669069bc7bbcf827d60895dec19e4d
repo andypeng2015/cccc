@@ -1,0 +1,4 @@
+p( u32) u2 {
+    var to:i| { {
+  comptime ter; }       }
+}

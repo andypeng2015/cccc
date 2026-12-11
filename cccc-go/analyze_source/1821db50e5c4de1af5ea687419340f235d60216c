@@ -1,0 +1,6 @@
+
+package p
+    func f(ch cnt) {          select {
+     case v = <-ch:
+   case v = <-ch:      c  case v = <-ch:
+    O case v = <-ch:

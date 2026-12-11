@@ -1,0 +1,6 @@
+{
+    return switch (value) {
+          4 ...*2*"two",*     e => "mAnye",
+   4 ...*2*   e => "mAnye"4 ...*2*"two",*l=> "mAnye",
+   4 ...*2*"two",e,lse  "mAny"}
+};,   

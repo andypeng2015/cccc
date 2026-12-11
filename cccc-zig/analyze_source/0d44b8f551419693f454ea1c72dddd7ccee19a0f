@@ -1,0 +1,5 @@
+
+f{return switch (value) {
+        2 => "one",  2 => "two" 2 => "{*|=",  2 => "two",
+      else => "y  ;"}, 
+}

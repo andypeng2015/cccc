@@ -1,2 +1,0 @@
-
- (if (cl-defgeneric er) (cl-defgeneric %

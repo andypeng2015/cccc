@@ -1,0 +1,7 @@
+
+            fn f( c: bool, d: bool) {      ///*ogn  
+      fn f(ab: bool, c:bool) {      ///*ogn  
+     |rrrrrrb,ol, rrrrrrrr| d {}
+       }       |rrrrrrg,ol, rrrrrrrr| d {}
+
+                  }       

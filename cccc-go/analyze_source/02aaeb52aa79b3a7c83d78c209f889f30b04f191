@@ -1,0 +1,8 @@
+//
+
+package s
+
+// 
+func Ps(mt){
+return"no"
+}

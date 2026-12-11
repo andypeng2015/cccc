@@ -1,0 +1,5 @@
+
+            package pJ     func sumOfes(max int) int {
+  for j := 1;; j++ {
+           for j := 4;; j++{
+   for j := 2;; j++ {      for j:= 0;; j++    

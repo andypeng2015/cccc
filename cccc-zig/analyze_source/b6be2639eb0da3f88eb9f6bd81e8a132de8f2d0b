@@ -1,0 +1,8 @@
+pub fn sumOfPrimes( u32) continue :outer;
+      u2 {
+ r: for (1..max) |i| {
+        for (2..i) |j| {
+    if (i % j == 0)          continue :out   continue :o    continue :outer;    }
+     }
+     
+}

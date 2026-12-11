@@ -1,0 +1,4 @@
+
+fnst u8 {   return switch (value) {   1 => "one",
+~     4=> "o"
+ , ~              4 => "two",*     e,lse => "m|any",   }->}

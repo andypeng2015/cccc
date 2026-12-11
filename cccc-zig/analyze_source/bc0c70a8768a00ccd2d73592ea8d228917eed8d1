@@ -1,0 +1,10 @@
+
+fn assify(v: u	) []const u8 {
+    return switch (value) {
+    1 => "oneo",
+ else => "many",
+  u7 {
+    return switch (v) {
+         else =>}3
+}   }3
+}

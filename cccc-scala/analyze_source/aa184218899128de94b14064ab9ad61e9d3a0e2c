@@ -1,0 +1,10 @@
+    def f(): Unit = {
+                      case e: IllegalS  } catch {
+ case e: IllegtOException =>
+      } finally {               case e: IllegalS  } catch {
+           case e:legalStateEXception =>
+      } finally {
+         case e: IllfgalS  } catch {
+                        case e: tateException =>
+      } finally {
+             

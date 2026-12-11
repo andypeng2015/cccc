@@ -1,0 +1,7 @@
+
+   when (n)({  3 -> "a couple"else -> "lots"
+      ->"one"
+ else -> "lots"
+ 1 -> "a "
+  else-> "j }
+  

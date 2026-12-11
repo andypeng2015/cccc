@@ -1,8 +1,0 @@
-
-       package p
-            func f(a) {
-              -a && b || + -a && b || +
-<-a && &c |~ +dc ||<-a && bc || +d&&c  funa && Kbc |& c bc || +d&+dc           funa && b +& c |& c <-a && bc || +d&&c b ||-a && bc || +d&&+d b +c |& c na && b +& c |& c <-a && bc <-afa && bc || +
-<-a && bc || +d&&c lll|| +dc | +
-<-a && bc || +d&&c || +dc <-a && bc || +d&     A && b +& c ||* dc x d
- }       

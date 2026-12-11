@@ -1,0 +1,7 @@
+
+pu{ v = 0;
+{ o: for (0..,ax) |i|-l;
+}
+  o: for (4..,ax) |I| {
+;} retl;
+}

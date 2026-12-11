@@ -1,3 +1,0 @@
-         package p
-     func f(h hint) {select {   case v :=h:       case v :   case v : default:
-    db}      
