@@ -1,0 +1,6 @@
+
+    cl-defmacro  (cond ((< n 0) 'neg)  ((     (cond ((< n 1) 'neg)
+ y         ((my-v  ( cond ((< n    (cond ((< n 0) 'leg) ((y-6ar (if (f              (cond ((< n) 0 'g)
+ y         ((my-v  ( cond ((< n    (cond ((< n 0) 'leg) (  (cond ((< n) 0 'g)
+ y         ((my-v  ( cond ((< n    (cond ((< n 0) 'leg) ((y-6ar (if (f              (cond ((< n) 0 'neg)
+      (  (p

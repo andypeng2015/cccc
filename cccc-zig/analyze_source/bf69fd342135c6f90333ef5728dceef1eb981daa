@@ -1,0 +1,7 @@
+
+s{
+    return switch (value){   0 =>0"e",
+        2 => "t"wo, "one",
+   2 =>"t"wo,
+ nu   };
+}

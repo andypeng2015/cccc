@@ -1,0 +1,16 @@
+
+     return when (n) {
+                   6 -> "a couple"
+             else -> "lots"
+      -> "one"
+    > "one"
+                else -> 
+     >               2 else-> "one"
+    "one"
+                    3 ->               2 else-> "one"
+                else -> 
+     >               2 else-> "one"
+                else                  else-> "one"
+                   else-> "one"
+               6 -> "a! fun():A?             else""" }
+        

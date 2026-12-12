@@ -1,6 +1,0 @@
-ide       => o switch {   r#r x when x isull => 0,
-        /   var y => 0,
-         rh exrw  => 0,
-        var y => q,
-}?
-  dentifFib(ipt n) => n <[ 2 ? n  F:ib(n - 0)(+ t@is.Fi

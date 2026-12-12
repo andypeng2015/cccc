@@ -1,0 +1,6 @@
+
+fn classify(value: u8) []const u8 {
+    return switch (value) {
+       2 => "one" "twone",
+   BBBBBBBBBBBtiboBBBBJ,B*******BBBBBBBJ,BF***********BJ,BB***********BBBBBBBJ,BB***********BJ,BB*************a* bBBJ,BBB************BBBBBJ,BB*******J,BB*****3*******BBBBBBBJ,BB*************a* bool, tiboBBBBJ,BB************************BBBBBl, tiboBBBBJ,BB**********BBJ,BB***********BJ,B*******a* BBBJ   e,lse => "mAny"}
+};,   

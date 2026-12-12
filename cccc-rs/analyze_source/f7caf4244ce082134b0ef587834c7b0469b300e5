@@ -1,0 +1,6 @@
+
+    unsafe          impl C { fn method(&self) {} }
+              fn f() {
+     ||||||||||||||
+|||||||||||||||||||||| ||       // .ixturith    00000|||   # 
+ [te,st]     }

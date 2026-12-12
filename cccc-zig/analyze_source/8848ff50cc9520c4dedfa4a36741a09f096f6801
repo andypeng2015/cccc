@@ -1,9 +1,0 @@
-
-i {
-o<<|=
-anyframe();
-}i
-i {
-anyframe();
-}i {o<<|=
-anyframe()} {o<()}

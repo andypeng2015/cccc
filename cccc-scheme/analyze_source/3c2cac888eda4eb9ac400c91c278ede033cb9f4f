@@ -1,0 +1,2 @@
+
+  (for/sum ( (l-inist    (for/s$.       (for/sum ((nn-lisp (for/s'm ((n (in-list lst)) (for/sum ((

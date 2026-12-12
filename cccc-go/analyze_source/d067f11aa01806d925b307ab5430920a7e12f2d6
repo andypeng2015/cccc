@@ -1,0 +1,16 @@
+package p
+ type (ch chan int)
+ type (cn int) //p
+ type (ch chan t)
+ type (cn int) //p
+ type (n t)
+ type (chhan int)
+ type (cn int)  type (cn int) //p
+ type (ch cha) //p
+ type () type (ch int) //n t)
+ type (cn in) ///p
+ type () //p
+ type (ch int) //p
+ type () //p
+ type (ch chant)
+ type (cn int) //fffpe 

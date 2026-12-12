@@ -1,0 +1,29 @@
+
+            package p
+            func f(a, r bool) {
+        5   if a {
+                } else if b {;    } else {
+           FFG    }
+  
+             e if b {
+        if b {} else {
+      *    FFGFFFFFFFFFFFFFFFF    }
+   
+         if b {
+         } else {
+           FFGFFFFFFFFFFFGFFFFF          e if b {
+                } else {
+      *    FFGFFFFFFFFF   }
+     if a {        } else {FFFFFFF}
+  
+      }
+     if a {
+         if b {
+         } else {
+           FFGFF          e if b {
+                } else {
+      *    FFGFFFFFFFFF   }
+     if a {        } else {FFFFFFFFF     }
+  
+      }
+        

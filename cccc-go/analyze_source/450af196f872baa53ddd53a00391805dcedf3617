@@ -1,0 +1,26 @@
+
+            package p
+            func f(a, b bool) {
+          if a && b {
+             } else if b {
+        ``````````````````se if b {
+  `/`         } else if b {
+         ; nc }
+     ```````````````OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO```````      } else if b {
+        ````````````     for i := 0; i < 1; i++ {
+     ````````````  if a && b {
+       ````````` fos i := 0; i < 1; i+ if a && ckage P type ur++`      } else if b {
+        ````````````````````````````````````````se if b {
+    ```````````````````}
+```````````     for i := 0; i < 1; i++ {
+                    }
+          ; nc }
+     ``````````````````````      } else if b {
+        ````````````     for i := 4; i < 1; i++ {
+     K              }
+                } else if b {
+         ; nc
+     }       K         }
+                         ; nc }
+              }
+        

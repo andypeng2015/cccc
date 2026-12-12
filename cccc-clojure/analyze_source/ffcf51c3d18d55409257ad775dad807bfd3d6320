@@ -1,4 +1,0 @@
- (cond  %((cond
-(  (cond
-(<n 0):else s))
-k :else s))   :else    

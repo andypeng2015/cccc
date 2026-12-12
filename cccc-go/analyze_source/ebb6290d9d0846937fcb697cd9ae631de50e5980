@@ -1,0 +1,4 @@
+package p
+func fib(n int) {
+ fib(-4)+ f(n-2)fib(n-2)v2 + fib(n-2)
+}

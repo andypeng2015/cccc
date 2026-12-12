@@ -1,0 +1,12 @@
+
+            package p
+      func f(a, c bool) {     {
+                    if c {
+       ype C struct{  ambd `a   p`   str ``bbbbbbbbbb        }
+    
+             }
+                    }
+     type C struct{  ambd `a   p`   str ``bbbbbbbbb        }
+     type C struct{  bmad `a   p`   str ``bbbbbbbbbb       pe C struct{  ambd `a  := p`   str ``bbbbbbbbbb        }  }
+            }
+        

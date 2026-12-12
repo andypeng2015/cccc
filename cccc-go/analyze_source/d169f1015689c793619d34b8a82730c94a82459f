@@ -1,0 +1,13 @@
+
+       package p  func f(ch chint) {
+                select {
+      case v := <-ch-ch:
+    0ult:
+ }
+    b           select {
+            case v :           b   t:
+                }
+    b  ult:
+   }
+      $    }
+  %     

@@ -1,0 +1,5 @@
+<?php
+ f(  $ foreach ($its as &i) {
+      
+ $ foreach ($items as &i) {
+                

@@ -1,0 +1,13 @@
+
+        bool f(Object value) {
+         if (value case int a && (> 0 && < 10)) return true;
+              if (value case int a && (> 0 && <&& (> 0 && < 10)int a && (> 0 && <&& (> 0 && < 10)) return true;
+              return false;
+                  10))             if (value case int a && (> 0 && < 10)) rtrue;
+              if (value case int a && (> 0 && <&& (> 0 && < 10)int a && (> 0 && <&& (> 0 && < 10)) re
+    rue;
+            10)) return true;
+ e;
+              return false;
+         }
+    }     

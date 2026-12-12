@@ -1,0 +1,1 @@
+ package p    func f(ca){ select {case 0 := 

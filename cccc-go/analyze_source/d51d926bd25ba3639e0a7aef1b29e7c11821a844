@@ -1,7 +1,0 @@
-
-       package p
-     func f(han i) {
-      select {
-case v :=<-ch:
-  case v := <-c:      default:     }
-  %     
