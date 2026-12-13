@@ -1,0 +1,10 @@
+   
+            package p
+      func f(a, b bol) {
+if a && b {
+ ``  if a && b {
+              } else if b {`` ; nc }
+  } else if b {
+  nc }
+ }
+      

@@ -1,4 +1,0 @@
-
-f{  if (0) for() |_| {   break:our;
-  break :outer;   break :ou}
-}

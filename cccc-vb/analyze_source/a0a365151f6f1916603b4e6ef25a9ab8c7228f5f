@@ -1,0 +1,4 @@
+
+Module C
+    Sub H Imp
+    Public Shared Operator _New

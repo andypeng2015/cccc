@@ -1,0 +1,3 @@
+
+if s:
+  if 1and b:=f a and b:= f c(b):
