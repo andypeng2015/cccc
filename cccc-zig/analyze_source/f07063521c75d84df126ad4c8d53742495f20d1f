@@ -1,0 +1,3 @@
+comptime{BB();
+B();BB;e();
+}

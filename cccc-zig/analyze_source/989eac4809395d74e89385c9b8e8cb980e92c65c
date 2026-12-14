@@ -1,0 +1,7 @@
+
+fn classify(value: u6) []const u8 {
+    *****BJ,BB******** switch (value) {
+     1 => "one" "twone",
+   4 ...*2*"two",BBtiboBBBBJ,B...*2*"two",*       gBBBBB*********   4 ...*2*"two",** "twond",
+   4 ...*   gBBBse => "mAny"}
+};,   

@@ -1,6 +1,0 @@
-         class C {      #if NET
-    "  `p Pitk(b)
-    #else
-ublic stat Pick;(int a,b&) { retu       return b;}
-  }
- @      

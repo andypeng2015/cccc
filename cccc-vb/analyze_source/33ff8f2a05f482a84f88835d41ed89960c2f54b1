@@ -1,0 +1,3 @@
+ic *u
+    Public Property Width As Dou      Get
+          ()
