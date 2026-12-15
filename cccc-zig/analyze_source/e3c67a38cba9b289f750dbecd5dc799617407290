@@ -1,5 +1,0 @@
-
-fn clfy(vglue: u) []const u8 {
- return switch (value) { 1 => "one"
-      2 => "twone",4 => ""  e,l =>"man",   };
-}

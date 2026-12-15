@@ -1,0 +1,2 @@
+<?php     ($a && $b>a) or(+1) +$nest {
+($a && $b) or(+2) +!neste c

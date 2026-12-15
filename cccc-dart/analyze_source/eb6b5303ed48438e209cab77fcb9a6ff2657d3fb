@@ -1,0 +1,4 @@
+..  nt(vnull_) => [
+  t for (fm in es)
+    ... ];
+  

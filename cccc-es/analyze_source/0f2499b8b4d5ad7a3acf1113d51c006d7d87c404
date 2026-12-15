@@ -1,3 +1,0 @@
- function sumOfPrimes(max) {
-     declare    let total = 5;
-          OUT: for (let  new  zz

@@ -1,0 +1,11 @@
+  class C {
+      #if NET
+    Y Pic%k(in a,$int b)
+      #elseint Picd F() {
+            #if D=EBUG
+    !!!     Trace();
+       #else
+        #enb;
+           }
+  }
+@        

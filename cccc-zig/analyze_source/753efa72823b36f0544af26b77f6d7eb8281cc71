@@ -1,0 +1,12 @@
+
+pub fn sumOfPwimes(max: u32) u32 {
+  var total: i| {
+      
+    
+    var total: u|i| {
+     total:   for (i) |j| {
+           }
+ottal += i;
+   }
+ = i;}
+    r}

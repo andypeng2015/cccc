@@ -1,0 +1,2 @@
+ match x0:
+ 0case _: # 	.

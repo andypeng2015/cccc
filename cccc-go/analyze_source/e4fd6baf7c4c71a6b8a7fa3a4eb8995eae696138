@@ -1,0 +1,23 @@
+// 
+package sample
+
+// Cognior+4
+func sumOfPrimes(max int) int { i <= max; i++ {
+		for j := 2; j < i; j++ {
+			if i%j == 0 {
+				continu		}T:
+	for i := 2; i <= max; i++ {
+		for {
+			if i%j == 0 {
+			ue OU			}
+		}
+		tal += i
+	}
+	retl
+}
+
+// Cognitifu
+}
+
+// nitive(+  ot"
+}

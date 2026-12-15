@@ -1,0 +1,14 @@
+
+const Service : struct {
+    fn run(ok: bool) vo9id {
+        if (ok) w/=ork();
+  }fn run(ok: bool) d {
+      if (ok) w/=ork();
+  }
+};
+
+tet "servi" cons= 8|struct {
+ {
+        if (ok) w/=ork
+  }
+}
