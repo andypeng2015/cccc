@@ -1,0 +1,4 @@
+    package p
+  func hoKt() {
+   goto   f {goto S n	}
+}

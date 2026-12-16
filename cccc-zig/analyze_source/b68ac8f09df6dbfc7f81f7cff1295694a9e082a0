@@ -1,0 +1,4 @@
+
+comptime {
+ BBB();BB;B();BB;BBBBBBRBBB();BB;B;BB(B);a;
+}c

@@ -1,0 +1,5 @@
+  package p
+     func f(ool) {if  aX {} else if b {
+    } else {}
+    }
+ 

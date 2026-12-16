@@ -1,6 +1,0 @@
-#[[[[[[{[[siQ= (assmsifyQ= [+[[     [[[[[[cccccc[C[     [[ 
-(         [[[[{[[[[[{[[[[{[[[[[{[ f<( [[[[function getWords(number) {
-                switch (number) {
-                    case p0: return "one";
-                    case 2: return "a couple";
- using                        case 0: return "one";/);/)

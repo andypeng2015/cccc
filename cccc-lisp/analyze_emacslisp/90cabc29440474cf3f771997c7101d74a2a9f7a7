@@ -1,4 +1,0 @@
-
-( cl-etypecase 2%d)(
-  cl-etypecase 1%d)(
- cl-etypecase 
