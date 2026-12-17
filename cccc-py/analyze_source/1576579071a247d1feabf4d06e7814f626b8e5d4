@@ -1,0 +1,18 @@
+
+def f():
+ $  try:y()
+    except     eperor:
+        pass
+    except Exception as e:
+       f():
+      except  lueEror:
+ 
+ $  except or:
+        pass
+    except Exception as e:
+       f():
+      except    exce ValueError:
+        pass
+    except or:
+        x   ss
+    except Exception as e:p()

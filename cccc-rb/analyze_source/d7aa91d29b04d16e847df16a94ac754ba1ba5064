@@ -1,0 +1,20 @@
+   ngt, $af,b2 $
+bz, $w,b1  $af,b? $
+bz, $w,b0  z, 
+bz, $w,b1  $af,b1 $
+bz, $w,b1  z, $
+ $af, $af
+bz, $
+, $$
+$af, $a
+bz, $
+, $af,b,b2 $
+bz, $w,b1  $af,b z, 
+bz, $w,b1  $af,b1 $
+bz, $w,b1  z, $
+ $af, $af
+bz, $$
+$$af, $af
+bz, $
+, bz, $af,g1    $axrdz, $@
+b, $bz, $af,g1    $axrdsf,b2)

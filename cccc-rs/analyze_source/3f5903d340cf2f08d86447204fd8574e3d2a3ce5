@@ -1,0 +1,5 @@
+
+            fn outer      fn inner() { if true {} }
+   #ﻯ             
+#ﻯ            nf outer()         fn outer { if  
+#ﻯ      }  0 

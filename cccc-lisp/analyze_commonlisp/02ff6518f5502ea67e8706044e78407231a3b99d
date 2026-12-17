@@ -1,0 +1,2 @@
+ i(define-compiler-macro n 0)  (define-compiler-macro z) 0 n
+(define-compiler-macro -

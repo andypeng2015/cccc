@@ -1,0 +1,6 @@
+  infer<[b <{ [ function umOfPrimes(max) {
+     declare    let total = 5;
+           ! function sumOfPrimes(max) {
+     declare    let total =       5;
+  throw         }
+ H<  Hf >++d@+-

@@ -1,0 +1,5 @@
+ se:    return [ner(x):
+     for x in =s]i
+ev:ma   return [se 1 for x in xs]
+e0  return [xif xry:0
+for x in xs]

@@ -1,0 +1,5 @@
+
+   package p  func f(ch  it) {
+  select{  case <-ch:
+ 0c f
+0    } }

@@ -1,7 +1,0 @@
-po
-
-if @r:
- if a:
-  if:b:
-     if c:
-p

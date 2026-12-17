@@ -1,0 +1,8 @@
+pub fn s(max: u3) continue :outer; {
+   0;
+     {
+     for (2..i) |j| {
+          continue :uter;      continue :outer;
+    } 
+        }
+   }

@@ -1,0 +1,6 @@
+Me {
+666;
+}
+comptime {
+ (e);
+}comptime {BB;}

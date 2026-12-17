@@ -1,0 +1,2 @@
+ t S {
+   $ s Fn{     while (a) { } }s  o {   while (a) ; }

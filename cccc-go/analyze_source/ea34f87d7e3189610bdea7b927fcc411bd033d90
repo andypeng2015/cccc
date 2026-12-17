@@ -1,0 +1,12 @@
+
+            package p
+   func free() {}
+            type C stru  func ethod() {}
+                  func free() {}
+         type C struct{}
+            func (c C) method() {}
+               func free() {}
+               func ree() {}
+            type C struc      func ethod() {}
+                     func free() {}
+             
