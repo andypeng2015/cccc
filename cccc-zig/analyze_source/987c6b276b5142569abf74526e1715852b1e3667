@@ -1,0 +1,10 @@
+f test{
+//!%
+}u test{
+
+}
+f test{ //Bc
+}{}
+pp test{
+}{
+}ba->erouter

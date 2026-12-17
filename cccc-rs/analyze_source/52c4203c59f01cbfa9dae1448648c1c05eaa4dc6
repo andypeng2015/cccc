@@ -1,0 +1,46 @@
+
+ 
+          fn f(a:o) {
+        ///*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }               fn f(a:o) {
+        ///*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }                fn f(a:o) {
+                  ///*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }          fn f(a:o) {
+                ///*ogn 
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0     /0      }                fn f(a:o) {
+                  ///*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }          fn f(a:o) {
+                ///*og           fn f(a:o) {
+                  ///*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }          fn f(a:o) {
+                ///*ogn 
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0     /0      }                fn f(a:o) {
+                  ///*ogn  
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }          fn f(a:o) {
+                ///*ogn 
+     |rrrrrrr|d {rr:yield}
+
+    ?   /0      }       

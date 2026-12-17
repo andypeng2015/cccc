@@ -1,0 +1,5 @@
+      class C {
+{}
+    factory C.named() =>  0;
+     {}
+     factory C. a` (

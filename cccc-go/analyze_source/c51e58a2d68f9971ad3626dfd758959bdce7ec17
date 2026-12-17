@@ -1,5 +1,0 @@
-package p
- type (n int)
- type (cn n) //p
- type(an t)
- type (c t) //

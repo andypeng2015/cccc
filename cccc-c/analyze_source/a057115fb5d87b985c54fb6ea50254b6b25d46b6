@@ -1,2 +1,0 @@
-
- t fib {return fib() + fib(fib(); 

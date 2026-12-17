@@ -1,0 +1,16 @@
+
+i {
+o<anyframe();
+}
+i {
+o<<|
+anyframe();
+}
+i {
+o<<|=
+anyframe();
+}
+i {
+o<<
+anyframe();
+anyflo<}

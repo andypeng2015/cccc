@@ -1,0 +1,4 @@
+8 {
+    return switch (value) {
+   "one", 4 ...*2*"two",*    e, 4 ...*se => "mAny"}
+};

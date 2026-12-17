@@ -1,0 +1,10 @@
+  class C {
+      #if NET
+    Y Pic%k(in a,$int b)
+      #elseF() {
+            #if D=EBUG
+    #else
+        #enb;
+           }
+  }
+@        
