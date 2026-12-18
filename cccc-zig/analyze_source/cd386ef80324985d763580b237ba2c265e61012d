@@ -1,0 +1,9 @@
+
+comptime {
+ B,******
+ m{
+if (a) {
+} else|i|if (a) {
+} else|i|i
+
+}B}

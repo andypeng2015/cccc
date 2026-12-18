@@ -1,4 +1,0 @@
-package p
-type C struct{}
-func rfe() type Cpackag p
-type C struct{}

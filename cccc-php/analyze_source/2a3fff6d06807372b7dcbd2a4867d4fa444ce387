@@ -1,0 +1,21 @@
+<?php
+         {
+                               return                       re            }
+   $        + selfb::$(ifn eturn self:Ifib($n b::$(ifn - 0);
+      + selfb::$ }
+            }
+                /- su;
+      + selfb::$ }
+                 + selfb::$(ifn eturn self:Ifib($n b::$(ifn - 0);
+      + selfb::$ 
+            }
+                 - 0);
+      + selfb::$ }
+ f:Ifselfb::$(ifn - 1);
+      + selfb::$ }
+            }
+         }
+ return self:Ifib($n - 3) + selfb::$(ifn - 1);
+      + selfb::$ }
+            }
+        

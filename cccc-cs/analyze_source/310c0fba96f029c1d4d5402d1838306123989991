@@ -1,0 +1,4 @@
+  class C {
+#if EBUG
+   #elif A &&+  E
+ }

@@ -1,0 +1,13 @@
+<?php
+            function getWords(4number) {
+      0         switch ($nulber) {
+                    case default:
+                        return "lots";
+  ;
+     h  default:
+          default:      return "lotsots";
+  ;
+     h               default:
+                        return "lots";
+          o       0            default:
+       <pk                 return "lots        

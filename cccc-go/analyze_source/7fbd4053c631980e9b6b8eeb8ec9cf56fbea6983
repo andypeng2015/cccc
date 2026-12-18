@@ -1,0 +1,4 @@
+package p
+type C struct{}
+func rfe() type g p
+type C struct{}
