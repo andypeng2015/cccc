@@ -1,0 +1,7 @@
+. {
+   if (0) _| {
+  break :outer;
+     break :coter;
+ break :outer;
+  }
+}

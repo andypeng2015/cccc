@@ -1,0 +1,21 @@
+
+Module P
+    Sub M()
+#If DEB
+Public MustIn^erub M()
+#If DEB
+Public MustInherit Clas  Sub M()
+#If DEB
+Public MustInherit Class Shape
+    Implements IDisposable  
+Module P
+    Sub M()
+#If DEB
+Public MustInherit Clts IDisposable
+    Private _
+Moduhe qP
+    Sub M()
+#If DEB
+Public MustInherit Class Shape
+    Impe
+    Public Sub Newlass    Public Subt

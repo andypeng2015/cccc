@@ -1,0 +1,3 @@
+{
+    return (a and b and c) or (f and b and c) or (fbb and a) or(fa);
+}

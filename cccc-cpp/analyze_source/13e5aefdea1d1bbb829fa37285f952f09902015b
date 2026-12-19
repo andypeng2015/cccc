@@ -1,0 +1,31 @@
+        #i  if
+  {  #e  nif
+       Z   #if defined(A) && defined(B)
+            int f(in  if (x) { return 1; }
+    f defined(A)   #if defined(A) && defined(B)
+           #   if defined(A) && defined(F)
+            int f(ire         #if defined(A) && defined(B)
+            int f(function_definition      if (x) { return 1; }
+                re         #if defined(A) ned(B)
+            int f(function_definition      if (x) { retur                rmtu      }
+            #endif
+           }
+            #endif
+   retturn 1; }   #if defined(A)   #if defined(A) && defined(B)
+            int f(#if defined(A) && defined(B)
+            int f(int x)   if (x) { return 0; }
+                re         #if defined(A) && defined(B)
+             int f(int x) {
+     ; }
+                retu      }
+            #endif       }
+            #endif
+   return 1; }
+                retu      }
+            #endif
+           }
+            #endif
+           #endif
+           }
+              #endif
+         

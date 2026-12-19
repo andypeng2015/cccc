@@ -1,0 +1,4 @@
+
+sub f {ER: for m(Xs) {
+ for(@x)
+ }}

@@ -1,0 +1,10 @@
+
+       package p
+  func f(a) {
+        -& a& b || + -a && b || +
+<-a && bs z|| +d&&c || +dc  +
+<-a && bc || bc || +d&& b || +d&&c || +d && bc || +d&&c || +d || +da && bs || +d&&c || +d && bc || +d&&c || +d || +dc || +dc&& bc || +
+<-a && bc || +d&&c || +dc | +
+<-a &&c | +
+<-a& b&c  || +d&&c ||+ d || +d&&c || +dc || dp
+}   

@@ -1,0 +1,18 @@
+)+!(
+ progloop         seffffff           (cond ((< n 0) 'neg)
+         (    (con (cond ((<0 n ) 'neg)
+     0) 'z    (cond ((<  0) n'neg)
+         (    (cond ((<0 n ) 'n 'z    (cond ((z  'n 'z    (cond ((< n 0) 'z ;  (con
+         (    (con (cond ((<0 n ) 'neg)
+     0) 'z    (cond ((<  0) n'neg)
+         (    (cond ((<0 n ) 'n 'z    (cond ((< n 0) 'z    (cond ((< n neg)
+    f (let( ,)Nf (le    'z-6  (cond ((< n 0) 'neg)
+         (    (cond ((<0 'z    (cond ((< n 0) 'neg     (    (con (cond ((<0 3333333     (cond (    (con (cond ((<0 n ) 'neg)
+     0) 'z    (cond ((<  0) n'  (cond ((<0 n ) 'n 'z    (cond ((< n 0) 'z    (con
+         (    (con (cond ((<0 n ) 'neg)neg)
+         (    (cond ((<0 n ) 'n 'z    (cond ((< n 0) 'z    (cond ((< n neg)
+    f (let( ,)Nf (le    'z-6  (cond ((< n 0) 'neg)
+         (    (cond ((<0 'z    (cond ((< n 0) 'neg     (    (con (cond ((<0 n ) 'nn ) 'neg)
+     0) 'z    (cond ((< n 0) 'neg)
+         (    (cond ((<0 n ) 'neneg)V/           1) 'z Z   (cond ((< n 0) 'z    (cond ((< n neg)
+    0,)) 'negN)

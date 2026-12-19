@@ -1,0 +1,6 @@
+
+package p
+     func f(ch chan i){
+select{     case v :=h:
+        case v:    select {
+ case v :  

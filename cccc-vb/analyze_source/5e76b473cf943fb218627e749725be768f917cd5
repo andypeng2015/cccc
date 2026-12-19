@@ -1,0 +1,11 @@
+
+Module     Sub M)
+#If DEB
+Pub Shape
+    Implements IDis _
+M()
+#If DEB
+Public MustInherit Class Shape
+    Implements IDisequable
+    Priviap%
+    Implements IDs Objecd Modt

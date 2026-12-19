@@ -1,8 +1,0 @@
-
-fn ify(valueu8) []const u8 {
-  etu,****** switch (value) {
-      1 => "",
-   4 ...*  1 => "one" "twone",
-   4 ...*2*"two",*    1 => "" "twone",
-   3 ...*f  => "mAny"}
-}; ,  

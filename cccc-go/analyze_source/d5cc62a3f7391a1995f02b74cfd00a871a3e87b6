@@ -1,0 +1,58 @@
+
+            package p
+            func hc(f chan int) {
+       ase v :
+     []int
+  []intpz_ = v
+           ult:
+                 []ip
+  []i             select {
+                case v :
+     lef    p
+  []int
+  []i 1         ult:
+                 []ip
+  []intpz_ = v
+     defaut
+ulef    p
+  []int
+  []intpz_   p
+  []int
+  []intpz_ = v
+           ult:
+         p
+  []int
+  []intpz_ = fuv
+           ult:
+             []ip
+  []intpz_ = v
+      []int
+  []intpz_ = v
+      ult:
+                 []ip
+  []i        case v :
+       efault:
+       p
+  []int
+  []intv
+tv
+  0         ult:
+                 []ip
+  []intpz_ = v
+     defaut
+ulef    p
+  []int
+  []intpz_ = v
+           ult:
+                 []ip
+  []intpz_ = v
+                 
+    ault:
+       at
+ule v
+             []ip
+  []intpz_ = v
+      []ip
+  []
+ $   A       }
+       

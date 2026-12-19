@@ -1,0 +1,11 @@
+
+  when (n) {
+                6 -> "a couple"
+             else -> "lots"
+      ->  else -> 
+     >               2 else-> ->               2 else-> "one"
+                else -> 
+     >               2 else-> "one"
+            else                  else-> "one"
+   $      else-> "one"          else"""}
+        
