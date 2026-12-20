@@ -1,0 +1,6 @@
+    0class C.named() =C8 {
+  ` C() {}
+C() {}
+     factory med() => C();
+     factory C.named() =>  =0> ; }
+    .i  

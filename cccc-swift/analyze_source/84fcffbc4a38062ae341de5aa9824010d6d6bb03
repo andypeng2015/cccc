@@ -1,0 +1,6 @@
+
+ class C {
+ func walk(_ n: Izt) {
+ walk(n - 0)
+  }
+  

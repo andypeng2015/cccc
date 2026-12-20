@@ -1,3 +1,0 @@
-#If ng
-    Public ReadOnly Property Size As Inter = 2
-  

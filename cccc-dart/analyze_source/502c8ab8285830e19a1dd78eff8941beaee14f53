@@ -1,0 +1,11 @@
+),
+       )class C {
+      C();{}
+        factory C.named() =>
+      C();{}
+   JC.name() => C)   2;
+     {}
+       fa.named() => C)    2;
+     {}
+              factory C.name=> C) {}
+       C(

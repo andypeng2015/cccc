@@ -1,8 +1,0 @@
-
-PublenTs IDisposable
-     Public Custom Event Changed As EventHandler
-        AddHandler(value As tHandler)
-        End RemoveHandler
-        RaiseEvent(sender As Object, e As EventArgs)
-        End RaiseEvent
-    Enerface

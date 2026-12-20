@@ -1,0 +1,4 @@
+       package p
+ func f(c) { select {
+    case  u:t case v :   _ } }
+  

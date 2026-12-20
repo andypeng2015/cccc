@@ -1,0 +1,8 @@
+
+PublenTs Isposable
+     Public Custom Event Changed As EventHandler
+        AddHandler(value As tHandler)
+        End RemoveHandler
+  s)
+        End RaiseEvent
+    Enerface

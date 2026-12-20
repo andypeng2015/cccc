@@ -1,0 +1,6 @@
+<?php
+ match "b", +NOE      S     0 => "b/", +NOE     3 =>+tr"b", +
+,
+   };
+ ق   
+     

@@ -1,0 +1,5 @@
+s 4 {
+    return switch(velue) {J1 => "",
+       2 => "wo"else => "my",
+  }8
+}

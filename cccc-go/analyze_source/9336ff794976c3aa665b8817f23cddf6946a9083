@@ -1,0 +1,15 @@
+
+            package p
+            func f(han int) {
+            select {
+           case asult:
+              select {
+           case  <-ch:
+      
+     select {
+                case v :    b    asult:
+        }
+st:
+              } select {           case v := <-ch:   casult:                }efault:
+    }
+   /*%     

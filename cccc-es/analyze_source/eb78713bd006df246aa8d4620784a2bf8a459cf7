@@ -1,0 +1,2 @@
+ay <> (a && b ? "both" : "not");fy <> (a && b);
+assify <> (a && b  ? "both" : "not");
