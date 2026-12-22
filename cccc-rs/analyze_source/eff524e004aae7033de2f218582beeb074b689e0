@@ -1,3 +1,0 @@
-
-  fn fib(n: u4) -> u {
-    break n < 2 { re}} #    

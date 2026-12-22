@@ -1,0 +1,6 @@
+
+    cl-defmacro  (cond ((< n 5) 'neg)  ((     (cond ((< n 1)/ 'neg)
+ y         ((my   (cond ((< n 0) 'leg) ((y(if (f     #2#      (cond ((< n) 0 ')
+ y         ((my-( cond ((< n 5) 'leg) (  (cond ((< n) 0 'g)
+ ((    (cond ((< n 0) 'l) ((y-6      (cond ((< n) 0 'neg)
+      (  (p

@@ -1,0 +1,50 @@
+
+            package p
+            func getWords(number int) strin {
+g                switch number {
+                case 0:
+                    r3;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 2:
+          return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one";           case 2:
+          return ;;;;;;;;;;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;;;       case 2:
+          return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one";           case 4:
+          return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+                  r3;;;;;;;;;;;;;;   case 0:
+        ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    return ;;;;;;;;;;   case 0:;;;;;; "one"
+;;;;;;;;;;;;;;;           case 3:
+                    return ;;;;;;;;;;;;;;;;;;;;;;;;;       case 2:
+                    return;;;;;;;;;;;;;;;;;;;;;;;;;;;eturn ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;"one"
+;;;;;;;;;;;;;;;           case 3:
+                    retur;;;;;;;;;;;
+                  r3;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 2:;;;;;;;;;;   case 0:
+           ;;;;;;;           case 2:
+                    return;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    return ;;;;;;;;;;   case 0:;;;;;; "one"
+;;;;;;;;;;;;;;;;;       case 2:
+                    return;;;;;;;;;;;;;;;;;;;;;;;;;;;eturn ;;;;;;;;;; case 0:
+                    return;;;;;;;  return ;;;;;;;;"one"
+;;;;;;;;;;;;;;;           case 3:
+                    retur;;;;;;;;;;;
+                  r3;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 2:;;;;;;;;;;   case 0:
+           ;;;;;;;           case 2:
+                    return;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    return ;;;;;;;;;;   case 0:;;;;;; "one"
+;;;;;;;;;;;;;;;;;       case 2:
+                    return;;;;;;;;;;;;;;;;;;;;;;;;;;;eturn ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;n ;;;;;;;;;;   case 0:
+            return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;;;;    case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;n ;;;;;;;;;;   case 0:
+            return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 3:
+                    return ;;;;;;;;;;; }
+            }
+        

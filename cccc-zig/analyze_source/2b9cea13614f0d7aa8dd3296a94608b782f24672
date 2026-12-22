@@ -1,0 +1,5 @@
+ns {
+    return switch (value) {
+  1 => "e"       1 => "one"e => "mAnye"
+   4  => e,lse => "mAt",*       ee=> "mAny"}
+};,   

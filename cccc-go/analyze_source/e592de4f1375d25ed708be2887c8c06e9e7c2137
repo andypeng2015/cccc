@@ -1,0 +1,12 @@
+
+            package p
+            func free() {}
+    func free() {} func free() {}
+          func free() {}
+           func free() {}
+         type C s          func free() {}
+ func free() {}
+       func (c C) meod() {}
+        func free() {}  func free() {}            func free() {}
+           func (c E) method() {}
+           

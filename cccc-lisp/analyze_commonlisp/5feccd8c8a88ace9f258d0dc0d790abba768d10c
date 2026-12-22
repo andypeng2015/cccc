@@ -1,43 +1,0 @@
-
- 
- @ ! b d%0( typecase  o s ()
- 
- @ 
-  IImbda (x) da (x) () it(x) () 
-   os ()
-  IImbda (x) () it      it 
-   @ IImbda (x) () 
-  @ tyrecasda (x) () 
-   @  Db)0(;nd) )
-     typecase   os ()
-  IImbda (x) () it      it  it 
-  bda (x) () 
-  @ tyrecasda (x) () typecase  o s ()
- 
- @ 
-  IIImbda (x) () it      it  bda (x) () it a (x) da (x) () it(x) () 
-   os ()
-  IImbda (x) () it      it 
-   @ IImbda (x) () 
-  @ tyrecasda (x) () 
-   @  Db)0(;nd) )
-     typecase   os ()
-  IImbda (x) () it      it  it 
-  bda (x) () 
-  @ tyrecasda (x) () typecase  o s ()
- 
- @ 
-  IIImbda (x) () it      it  bda (x) () it 
-   @  os ()
-  IImbda (x) ()
-   os ()
-  IImbda (x) () itccase      it     IImbda (x) case   os ()
-  IImbda (x) @ IImbda (x) () b d)0(;nd) )
-     typecase   oe   os
-   @  os ()
-  IImbda (x) ()
-   os ()
-  IImbda (x) () itccase      it     IImbda (x) case   os ()
-  IImbda (x) @ IImbda (x) () b d)0(;nd) )
-     typecase   oe   os () 
-   os ( 

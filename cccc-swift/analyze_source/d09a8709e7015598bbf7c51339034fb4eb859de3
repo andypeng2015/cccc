@@ -1,0 +1,6 @@
+
+     func fib( -> In
+ {
+    fib( fib(n )
+     return fib(n - fib(2)
+      }

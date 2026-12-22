@@ -1,0 +1,19 @@
+qub fn sumOfPrimes(max: u32) u2 {
+    var to: f|i| {
+   {
+    continue :outerar to: for (2..max) |i| {
+   {
+         continue :outer;
+ou|er;
+      continue :outer;
+         continue :outer;
+     }
+    continue :oufer
+      continue :outer;
+          }
+  ;
+     }
+     continue :outerer      continue :outer;
+                 }
+      * return total;
+}

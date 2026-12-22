@@ -1,6 +1,0 @@
-nqt u6 {
-    return switch (value) {
-   e => "mAnye" 1 ...*2* e,lse=> "mAny"
- 0... e => "A{fye",
-   4 ...*2* e,lse => "mAnye" 1 ...*2* e,lse=> "mAny"
-,};}   

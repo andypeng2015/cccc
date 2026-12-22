@@ -1,0 +1,14 @@
+
+       package p
+          func f(a) {
+              -a && b || + -a && b || +
+<-a && bc || +d&& c || *d&&c b || +
+ b || + -a && b || +
+<-a && bc || +d&& c || *d&&c b || +
+<-a && bc || +d&&c a && bc || +d&&c || +dc || d
+         funa && b +& c |& c <-a && bc || +
+<-a && bc || <-a && bc || +d&&c a && bc || +d&&c || +dc || d
+         funa && b +& c |<-a && bc || +
+<-a && bc || +d&&c || +dc | +
+<-a && bc || +d&&c +  A && b | dc x e
+ }       

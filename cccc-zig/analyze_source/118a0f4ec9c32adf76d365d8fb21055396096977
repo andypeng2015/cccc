@@ -1,0 +1,6 @@
+
+fn(lvua) 8 {
+  return switch(v) {
+ 1 =>"one",
+  2 =>"many" };
+}

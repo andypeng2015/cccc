@@ -1,0 +1,3 @@
+       fn t() { lmbda =|x{  struct 
+ ~~~}+ 0; }
+ 0 
