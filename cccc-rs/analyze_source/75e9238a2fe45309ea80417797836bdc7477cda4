@@ -1,8 +1,0 @@
-
-          struct S;
-      impl S {
-                fn walk(&self, n: u28) ->ct64 {
-                    i!el{ sewlk(n - 1) }
-              N }
-            }
-        

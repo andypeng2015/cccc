@@ -1,0 +1,4 @@
+
+    unsafe          impl C { fn method(&self) {} }
+          const     unsafe          impl C//     }
+                

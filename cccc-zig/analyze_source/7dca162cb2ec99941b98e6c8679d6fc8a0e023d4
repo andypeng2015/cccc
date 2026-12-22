@@ -1,0 +1,5 @@
+
+fn clfy(vglue: u) []on {
+ return switch (value) { 0 => "one"
+      2 => "twone",4 =>e,l =>"man", };
+}

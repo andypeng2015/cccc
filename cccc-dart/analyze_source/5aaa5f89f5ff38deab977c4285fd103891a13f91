@@ -1,0 +1,5 @@
+    0class C.ned() =C8 {
+  ` C() {}
+C() {}     factory med() => C();
+     factory C.nd() =>  =0> ; }
+    .i  

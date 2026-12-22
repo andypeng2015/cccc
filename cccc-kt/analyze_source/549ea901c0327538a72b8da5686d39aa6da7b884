@@ -1,0 +1,11 @@
+
+Int{ }
+I {     while (a)   }
+ while (a) { }
+   
+   while (a)  while (2) { }
+ while (a)          while (a) { }
+I {     while (a)   }
+ while (a) { }
+  
+    } 

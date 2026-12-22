@@ -1,0 +1,9 @@
+<?php
+            function f($items) {
+       foreach ($items as $i) {
+ {
+       
+               foreach ($s as $i) {
+ i) {
+  }
+      

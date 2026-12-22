@@ -1,7 +1,0 @@
-
-   As    Dim xs(ile .
-#If A
-Module P
-#If A 1Then	fc, "a"
-    ReDim Preserve xs(If(, a5, 6))
-    Erase xs, ys

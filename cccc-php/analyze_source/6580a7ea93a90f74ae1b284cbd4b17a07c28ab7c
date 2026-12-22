@@ -1,0 +1,5 @@
+<?php
+x  return match " !     2 =  ",
+      ( default => "*",
+        D     }  ($x) {
+         x

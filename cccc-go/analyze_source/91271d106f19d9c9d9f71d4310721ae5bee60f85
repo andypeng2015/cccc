@@ -1,0 +1,82 @@
+
+       package p
+            func f(a) {
+              -& a& b || + -a && b || +
+<-a && bs || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c |= +dc | +
+<-a &         -& a& b || + -a && b || +
+<-a && bs || +d&&c +d&&c || +dc || dp
+ +
+<-a && bc || +d&&c i  +dc || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+<-a &         -&s || +d&c&c || +dc | +
+<-a && bc || +d&&c || +dc || dp
+             +z
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+& bs || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+<-a &         -& a& b || + -a && b || +
+<-a && bs || +d&&
+                  -& a& b || + -a && b || +
+<-a && bs ||dc | +
+<-a && bc || +d&&c || +dc || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+<-a &         -& a& bbs || +d&&c || +dc | +
+<-a && bp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c <-a & +dc | +
+<-a && bc || +d&&c || +dc || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+<-a && bc       -a && b || + -a && bmap || +
+ dp
+ +d&&c || +dc |-a && bs ||<-a && bc || +d&&c || +dc || dp
+ +d&&c  +
+<-a && bc || +d&<-a && bs || +d&&c || +dc | +
+<-a && bc || +d&&c || +dc || dp
+ +
+<-a && bc || +d&&c || +dc || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+<-a &        - & a& b || + -a && b || +
+<-a && bs || +d&&c || +dc | +
+<-a y| dp
+                  -&0a& b || + -a && b  dp
+             +z
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+& bs || +d&&c || +dc | +
+<-a && dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc |dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+<-a &         -& a& bbs || +d&&c || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +d<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+& bs || +d&&c +d&&c || +dc || dp
+             +
+<-a && bc || +d&&c || +dc || dp
+ +d&&c || +dc | +
+<-a &         +d&&c || +dc || dp
+             +
+<-a && bc || +d&&c || bs || +d&&c || +dc | +
+<-

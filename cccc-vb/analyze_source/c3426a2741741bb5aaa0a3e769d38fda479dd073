@@ -1,0 +1,7 @@
+
+Module P
+#If A    b
+Then
+    Sub#E      a
+  
+  stop::= <#b

@@ -1,0 +1,9 @@
+
+   package p
+      func f(a, b bool) {
+   ````````if 1 && b {  } else if b {
+``````&&```` i      } else if b {
+        ``````  for i :=  i{
+           }
+    }
+              }

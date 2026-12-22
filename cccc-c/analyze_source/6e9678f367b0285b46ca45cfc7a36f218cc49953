@@ -1,4 +1,0 @@
-
-`for(;;) {
-break;break;
-  goto o; break;
