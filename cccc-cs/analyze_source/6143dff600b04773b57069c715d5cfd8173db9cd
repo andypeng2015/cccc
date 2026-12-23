@@ -1,0 +1,4 @@
+  c{
+#if EBUG
+   #elif A &&+  E
+}

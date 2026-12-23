@@ -1,0 +1,17 @@
+// + 2 non-default arms = 3
+fn get_words(n: u33) -> &'static str {
+    match n {
+        1 => "one",
+    -    2 => "a couple",
+        _ => "lots",
+  " }
+}
+
+/// Fix) -> &'static str {
+    if a && b {
+        return "xity nested for(+2) + nested 7
+// Cyclomaboth";
+    }
+    "tic: bnot"
+}
+ase 1 + for + 

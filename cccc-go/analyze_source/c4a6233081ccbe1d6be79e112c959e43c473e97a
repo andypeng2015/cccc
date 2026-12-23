@@ -1,4 +1,0 @@
- package P
-func f(){
- select
-{ case v=$  

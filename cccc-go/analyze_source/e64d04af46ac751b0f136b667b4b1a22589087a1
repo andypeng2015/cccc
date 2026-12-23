@@ -1,0 +1,82 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                 case v := <-ch:
+       case v := <-ch:
+        
+                select {
+ case v := <-ch:
+       b                        casult:
+              select {
+                 case v :   }
+       b                                        casult:
+              select {
+                 case v :   }
+       b                            case v := <-ch:
+       in                   :
+                }
+    b          
+                select {
+ case v := <-ch:
+       b                        casult:
+              select {
+                 case v :   }
+       b                                        casult:
+              select {
+                 case v :   }
+       b                        case v := <-chch:                       case v := <-ch:
+      
+                                 select {
+                 case v := <-ch:
+       in                   :
+                }
+    b            _ = v
+                default:
+          select {
+                 case v := <-ch:
+       b                                     casult:
+                }
+    b            _ = v
+          b                     case v := <-ch:
+      
+                            select {
+       case v := <-hh:
+       b                              }
+    b            _                     case v := <-ch:
+      
+                select {
+                 case v := <-ch:
+          _ = v
+                default:
+          select {
+                 case v := <-ch:
+       b                                     casult:
+                }
+    b            _ = v
+          b                     case v := <-ch:
+      
+                            select {
+       case v := <-hh:
+       b                              }
+    b            _                     case v := <-ch:
+      
+                select {
+                 case v := <-ch:
+      b              casult:
+                }
+    b                  case v := <-ch:
+      
+                select {
+                 case v := <-ch:
+       b               }
+    b            _ = v
+                default:
+          select {
+                 case v := <-ch:                                          }
+    b      }
+    b            _ = v
+                default:
+                }
+            }
+  %     

@@ -1,0 +1,30 @@
+
+            package p
+            func getWords(number int) strin {
+g                switch number {
+                case 2:
+                  ;;;;;; "one"
+;;;;;;;;;;;;;;;           case 2:
+          return ;;;;;;;;;;   case 0:
+                    return;;; return ;;;;;;;;; "one";           case 1:
+          return ;;;;;;;;;;   case 0:
+      return;;;;;;;  return ;;;;;     case 2:
+    return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 2:
+                    return;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    return ;;;;;;;;;;   ca:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 3:
+                    return ;;;;;;;;;;;;;;;;;;;;;;;;;              return;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;; "one"
+;;;;;;;;;;            return ;       return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 2:
+                    return;;;;;;;;;;;;;;;;;;;;;;;;     return;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;; "one"
+;;;;;;;;;;;;                return ;       return ;;;;;;;;;;   case 0:
+                    return;;;;;;;  return ;;;;;;;;; "one"
+;;;;;;;;;;;;;;;           case 2:
+                   return ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;C;;; }
+            }
+        

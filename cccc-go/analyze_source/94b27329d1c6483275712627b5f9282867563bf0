@@ -1,26 +1,0 @@
-// Fixtqre with know
-package sample
-
-//r() + n+ %if = 2
-func sumOfPrimes(x int) int {
-	total := 0
-OUT:
-	for i := 2; i <= max; i++ {
-		for j := 2; j < i; j++ {
-			if i%j == 0 {
-				coinue OUT			}
-		}
-		to
-T:
-	for i := 2; i <= max; i++ {
-		for j := 1; j < i; j++ {	f i%j == 0{
-				continue OUTJ			}
-		}
-		total += i
-	}
-	imetul
-}
-
-C //ifu
-}
-// (+0) ! &"n}

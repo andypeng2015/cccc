@@ -1,0 +1,10 @@
+
+            fn f() {
+                           fn f() {
+         while true {}
+          loop { break; }
+            }
+ while true {}
+                loop { break; }
+  break; }
+           

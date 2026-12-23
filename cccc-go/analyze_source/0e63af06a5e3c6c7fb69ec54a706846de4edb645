@@ -1,0 +1,20 @@
+
+       package p
+            func f(a) {
+              -a && b || + -a && b || +
+<-a &&c|b |  +d&&c || +dc | +
+<-a && bc ||   funa && b +& c |& c bc || +d&+c || +dc | +
+<-a && bc || +d&&c || +dc |t dp
+            funa && b +& c |& c <d&&c || +dc | +
+<-a && bc || +d&&c || +dc |t dp
+       a && b +& c |& c  && bc || +d&&c || +dc | +
+-a && bc  bc || +d&&c a c || +d&&c || +dc || dp
+bc || +db +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || 3d&&c a && bc |bc || +& bc || +d&&+
+<-a && bc || +d&&c || +dc |t dp
+       a && b +& c |& c  && bc || +d&&c || +dc | +
+-a && bc || +d&&c b || +
+<-a && bc || +d&&c a c || +d&&c || +dc || dp
+bc || +db +& c |& c <-a && bc || +d&&c b || +
+<-a && bc || 3d&&c a && bc |bc || +&nA && b +& c || dc x d
+ }       

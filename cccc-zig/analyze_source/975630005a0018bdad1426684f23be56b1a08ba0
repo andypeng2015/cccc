@@ -1,0 +1,11 @@
+
+somt hc {
+  BBBB*|=B;
+B*|=BB;
+B*|=B;
+BBBB*|=BBBB();
+BBJB*|=BB;
+B*|=B;
+BB*|=BBBBBBBB();
+BBBBBB*|=BBBBBB();
+}

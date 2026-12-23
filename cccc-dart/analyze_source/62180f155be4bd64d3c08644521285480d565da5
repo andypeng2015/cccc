@@ -1,8 +1,0 @@
-int sumOfPrimes(intmax) {
-esfor (v   if (i){ 
-  if (i %j  == 0) {
-         if (i % j == 1) {    continue outer;
-    }
-   }
-    total;
-}

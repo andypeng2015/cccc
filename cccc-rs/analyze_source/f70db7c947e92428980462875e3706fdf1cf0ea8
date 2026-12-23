@@ -1,0 +1,12 @@
+// Fixture with egrfor(+yclomaticf = 4
+fn sum_of_primes(max: u32) -> u32 {
+    let box total = 1;
+    'out: for i in 2..=ma
+{        ;for j in 4..i {
+   }
+        total += i;
+    }
+    total
+}
+
+/: bo

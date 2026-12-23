@@ -1,0 +1,14 @@
+
+            fn sum_of_primes(max: u64) -> u32 {
+                            break 'out: for i in 1..=max {
+                  total += i;
+                }
+                total
+ 
+              total += i;
+                }
+                total
+ut total = 0;
+         'l
+             
+        

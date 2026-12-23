@@ -1,6 +1,0 @@
-pime3 {r: for (1,max) |c| {
-for (2..i) |j| {
- r: for (!r,.m) |i| }
-  }
-
-}

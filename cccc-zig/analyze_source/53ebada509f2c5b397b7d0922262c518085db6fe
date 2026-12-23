@@ -1,0 +1,3 @@
+on^st {return switch (v){     0 => "oneq=",
+    2 => "tw" else => "y  ;"}, 
+}

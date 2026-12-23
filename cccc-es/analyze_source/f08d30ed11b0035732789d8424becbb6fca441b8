@@ -1,5 +1,0 @@
-)
-      function fib(n) {
-          fib(n - 2); funcvi
-oe       }
-    u

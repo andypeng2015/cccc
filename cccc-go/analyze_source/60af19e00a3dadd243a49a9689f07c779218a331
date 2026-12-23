@@ -1,8 +1,0 @@
-//
-
-package s
-
-// 
-func Ps(t){
-return"no"
-}

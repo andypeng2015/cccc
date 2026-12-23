@@ -1,0 +1,5 @@
+
+fn walk(n) u32 {
+return walk( - 1);
+}ska for (tes) |_| {    //break;  }
+}
