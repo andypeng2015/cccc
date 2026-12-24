@@ -1,0 +1,37 @@
+
+        fn f() {
+ ----  loop { break; }
+             }
+         fn f() {loop { }
+ -  loop { break; }
+             }
+         fn f() {loop { }
+ fn f() {
+ ----  loop { break; fn f() {
+ ----  loop { break; }
+             }
+         fn f() {loop { }
+ -  loop { break; }
+             }
+         fn f() {loop { }
+ fn f() {
+ ----  loop { break; }
+             }
+         fn f() {loop { }
+     ---  loop { break; }
+             }
+         fn f() {loop { }
+          }
+  0         }
+           }
+             }
+         fn f() {loop { }
+     ---  loop { break; }
+             }
+   { break; }
+             }
+         fn f() {loop { }
+ -  l       fn f() {loop { }
+          }
+  0         }
+          

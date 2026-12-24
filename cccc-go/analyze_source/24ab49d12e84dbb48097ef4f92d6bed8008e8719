@@ -1,0 +1,10 @@
+
+  package p
+         func getWords(t) {          switch number {
+case 1:
+  return "on"
+    case 1:
+  return-"a c"
+  ; default:
+      return "lo"    }   }
+     

@@ -1,8 +1,0 @@
-<?php
-            function f($x) {
-                return match ($x)       ->         3 =<?php     fu       *         1, 2 => "a",
-         ->         4 =<?php
-       -rn match ($x)       ->         3 =<?php     fu       *         1, 2 => *         1, 2 => "a",
-         ->         3 =<?php
-      <[["b",
-  return match   ($i

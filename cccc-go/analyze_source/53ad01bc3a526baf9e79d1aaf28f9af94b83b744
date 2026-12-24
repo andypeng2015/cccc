@@ -1,0 +1,3 @@
+   package x  func f(nt) { select {
+  case v :    default:
+   }

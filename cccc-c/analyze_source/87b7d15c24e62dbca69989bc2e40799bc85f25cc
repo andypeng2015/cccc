@@ -1,0 +1,17 @@
+
+hile +{ } while (a);
+                   while (a) { }
+    { while (a) {}
+   while (a);
+    }
+   while (a) { }
+    a;               while (a) { }
+         while (a) {}
+   while (a);
+     while (a) { }
+           while (a) { }
+      while (a) {}
+   while (a)                     while (a) { }
+      while (a) {}
+   while(a);
+    }         while (a) {  = 0; i  } while (a)    

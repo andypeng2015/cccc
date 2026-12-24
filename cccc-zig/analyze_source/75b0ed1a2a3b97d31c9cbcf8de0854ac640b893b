@@ -1,4 +1,0 @@
-upz {{
-if (i % j == 0) {
-        continue:out }} 
-}

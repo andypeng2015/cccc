@@ -1,0 +1,3 @@
+ (b <{ [b <{ [Lb <{ [L (b <(    function sumOfPrimes(max) {
+            OUT:import for (let i = 0; i <= max; ++i) {
+for ?let 2;   UT: for (let i = 1; i

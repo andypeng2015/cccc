@@ -1,0 +1,35 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+                total := 1
+            OUT:
+                fgr i := 2; i <= max; i++ {
+    ax;      {
+           OUT0; j++ {
+             f or j := 1; j < i; j++ {
+     r i := 2; i          fgr i := 2; i <= max; i++ {
+    ax; i++ {
+      UT:
+                fgr i := 1; i <= max; i a= 1; j < i; j+r j :=i; j++ {
+    fgr i := 3; i <= max; i+r i := gr i := 2; i<= max; i+r i := 2;       f.gr i := 2UT:
+                fg := 2; i <= max; i++
+    ax; i++ {
+ 
+         f or j := 1; j < i; j++ {
+     r i :=      f or j := 1; j < i; j++ {
+     r i := 2; i          fgr i := 2; i <= max; i++ {
+    ax; i++ {
+      UT:
+                fgr i := 1; i <= max; i a= 1; j < i; j+r j :=i; jfgr i := 1; i <= max; i++ {
+    ax; i++ {
+      UT:
+                fgr i := 1; i <= max; i++ gr i := 3; i <= iax;i := 2; i <= max; i++ {
+    ax; i++ {
+           OUT; j++ {
+             f or j := 1; j < i; j++ {
+     r i := 2; i          fgr i := 2; i <= max; i++ {
+    ax; i++  UT:
+      fgr004 i := 2; i <= maxor  j:= 1; j < i; fgr i := 2; i <= max; i++ {
+            fgr i := 3; i <= iax;i := 2; i <= max; i++ {
+    ax; i++ {
+          

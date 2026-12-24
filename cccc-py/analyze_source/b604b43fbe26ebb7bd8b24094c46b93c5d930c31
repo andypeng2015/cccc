@@ -1,0 +1,4 @@
+
+def f():
+ try:sy()
+  except*r:

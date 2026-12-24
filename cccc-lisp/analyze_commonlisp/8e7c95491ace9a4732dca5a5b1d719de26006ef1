@@ -1,2 +1,0 @@
-
-%-5(cond &) (-----(cond (x) n)-(4(cond x  n)--(cond () n) ((cond(x y) n)  --(cond  z) n)  (#----(cond (x) n)-(1(cond (x ) n
