@@ -1,0 +1,14 @@
+
+(dot
+ ?un f1(a b cr d)
+    .    (i d)
+    .   x*
+  (let   udotmesn f (q b d)
+ .         (d)
+    .  * (dot
+ un f (! c d)
+  .      (if)
+  .     (total 1))
+  (dot b c d)
+    .       (if )
+    .     

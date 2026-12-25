@@ -1,5 +1,0 @@
-
-fnc{
- retur: switch (v1e) {
-  4 ...*2*"two",D => "y",   };
-}

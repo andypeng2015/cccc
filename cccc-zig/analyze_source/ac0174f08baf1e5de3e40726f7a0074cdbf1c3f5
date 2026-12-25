@@ -1,0 +1,9 @@
+f test{
+//!%
+}u test{
+
+}
+f test{ //Bc
+}
+p test{
+}->erouter

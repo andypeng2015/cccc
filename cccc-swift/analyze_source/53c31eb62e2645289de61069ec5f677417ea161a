@@ -1,8 +1,0 @@
-
- struct S {
-     W  subscript(i: Int) ->{
-   }
-   subscript(i: Intt {
-        }
-   W  subscript(i: I) nt {
-         } 

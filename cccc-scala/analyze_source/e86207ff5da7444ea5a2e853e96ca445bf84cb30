@@ -1,0 +1,5 @@
+
+otsct S:
+  extension (x: nt) def m
+  extension (x: Int,) def i extension (x: Int) def isPB
+  extension (x: Int) def isPos: B 

@@ -1,0 +1,19 @@
+
+            package p
+            func f(a, b bool) {
+          if a && b {
+             } else if b {````````````se if b {
+  `/`         } else if b {
+         ; nc }
+     `````OOOOOOOOOOO`      } else if b {     ````````````  if a && b {
+           } else if b {
+        ``{
+ ``````````     for i := 0; i < 1; i++ {
+                    }
+          ; nc }
+     ``````````````````````      } else if b {
+        ````````````     for i := 4; i < 1; i++ {
+     }       K         }
+                         ;        ; nc }
+              }
+        

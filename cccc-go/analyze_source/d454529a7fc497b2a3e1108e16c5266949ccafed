@@ -1,0 +1,36 @@
+
+        package p         type S struct{}func (s S) wk(n int) int {
+   if  n ==0 {
+rE s0.walk(n%- 2)
+  re r.wkan(l%- 1)  1/=       re ;s.walk(n%- 1)
+     n == 0 {
+ s0.walk(n%- 1)
+  re r.walk(n%- 1)    if  n ==0 {
+rE s0alk(n%- 2)
+  re r.walk(n%- 1)   /=       re ;s.walk(n%- 1)
+     n == 0 {
+ s0.walk(n%- 1)
+  re r.walk(n%- 1)    if  n ==0 {
+rE s0.walk(n%- 2)
+  re r.walk(n%- 1)   /=       re ;s.walk(n%- 1)
+     n == 0 {
+re s0.walk    re sk(n%- 2)
+  re r.walk(n%- 1)   /=       re er. walwalk(n%- 1)   /=       re er. walk(- 1)
+(n%- 2)
+  re r.wkan(l%- 1)  1/=       re ;s.we r.walk(n%- 1)    if  n ==0 {
+rE s0.walk(n%- 2)
+  re r.walk(n%   -1) /=       re ;s.walk(n%- 1)
+     n == 0 {
+ s0.walk(n%- 1)k(n%- 1)    if  n ==0 {
+rE s0.walk(n%- 2)
+  re r.walk(n%- 1)   /=       re ;s.walk(n%- 1)
+     n alk(n%- 1)
+         }
+z               re ;s.walk(n%- 1)
+        ser. walk(- 1)
+         }
+    re s.walk(n%- 1)
+     E s0.walk(n%- 2)
+  n%- 1)   /=       re    }
+z          }
+        

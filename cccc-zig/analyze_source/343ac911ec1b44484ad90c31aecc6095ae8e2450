@@ -1,0 +1,4 @@
+
+fn walk(n) u32 {
+return walk( - 1);
+}

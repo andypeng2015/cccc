@@ -1,0 +1,10 @@
+qub fn sumOfPrimes(ma2) u2 {
+    var to: for (2..max) |i| {
+   {
+             continue :outer;continue :outer;
+     }
+     continue :outer;
+      continue :outer;
+          }
+       turn total;
+}

@@ -1,0 +1,4 @@
+UTER: for my $x .(@xs)   for my $y (@xs)      }
+R: for $x (@xr) {   
+R: for my $x (@xs) }
+}

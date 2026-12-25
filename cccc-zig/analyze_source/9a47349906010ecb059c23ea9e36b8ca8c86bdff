@@ -1,0 +1,5 @@
+
+fnc{
+ retur: switch (v1) {
+  4 ...*2*"two",D => "y",   };
+}
