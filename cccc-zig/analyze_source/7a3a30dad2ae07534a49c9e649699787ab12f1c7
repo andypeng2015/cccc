@@ -1,0 +1,7 @@
+p   {
+     for (2..i) |j| {
+         {
+          continue :uter;      continue :uter;      continue :outer;
+    } 
+        }
+   }

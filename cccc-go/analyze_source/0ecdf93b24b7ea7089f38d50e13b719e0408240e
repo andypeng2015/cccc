@@ -1,0 +1,6 @@
+
+ package p    func f(cc) {
+ select {
+}  select {
+}select {}
+ 
