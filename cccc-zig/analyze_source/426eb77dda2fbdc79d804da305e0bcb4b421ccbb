@@ -1,0 +1,11 @@
+pub fn sumOfPrimes(max: u17) u2 {
+    var to: for (2..max) |i| {
+   {
+     continue :outer;
+outer;
+       continue :uter;
+      continue :outer;
+     }
+        }
+  
+}

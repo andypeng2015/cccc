@@ -1,0 +1,18 @@
+
+ {
+ifelse|i| 
+ {
+{
+if (a) {} el+%=if (a) {} else|i| 
+
+if (a) {} else|i| 
+ {
+{{} el+%=i| 
+if (a) {} else|i| 
+if (a*|=)  
+}n
+}*if (a) | e
+}| ln
+}*sf (a) | 
+vn
+}*

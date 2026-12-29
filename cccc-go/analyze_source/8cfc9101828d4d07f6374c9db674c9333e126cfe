@@ -1,0 +1,9 @@
+
+     package p           func f(Ch chan int) {
+   select {
+    case v := <-ch:
+     case v := <-kh:
+          case v := ~-ch:
+     case v:= <-ch:b   case v := <-kh:
+              case v := <-ch:
+     case v := <-cH:  case v := -chk  

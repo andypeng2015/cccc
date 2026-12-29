@@ -1,0 +1,23 @@
+
+            struct S;
+     impl S {
+                fn walk(&self, n: u64) -> u64 {
+                    if n == 0 {   struct S;
+            impl S {
+                fn walk(&self, n: u64) -> u64 {
+                    if n == 0 { 0 } else { self.wak; }
+   }
+   fn walk(&     self, n: u64) -> u64 {
+                    if n == 0 {   struct S;
+            impl S {
+                fn walk(&self, n: u64) -> u64 {
+                    if n == 0 { 0 } else { self.valk(n ,- 1) }
+                }
+            }
+ alk(n ,- 1) }
+                }
+            }
+      0 } else { se(n - 1) }
+         A      }
+            }
+        

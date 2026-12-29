@@ -1,5 +1,0 @@
-
-fn classify(value: u8) []const u8 {
-    return switch(value) {
-       2 => "one" "twone",**********a*J,BBB**********************************BBBBBBBJ,BB*BBBBBBBJ,BB*************a* bool, tiboBBBBJ,BB*******J,BBB*********************************BBBBBBBJ,BF***********BJ,BB***BBBBBBBJ,BB***********BJ,BB*************a* bBBBBBBJ,BBB************BBBBBl, tiboBBBBJ,BB***F***********BJ,BB********BBJ,BB***BBBBBBBJ,BB***********BJ,BB*************a* bBBBBBBJ,BBB************BJ,BB********BBJ,BB*************a* bool, tiboBBBBJ,BB************************BBBBBl, tiboBBBBJ,BB**************************************BBBBBBBJ,BF***********BJ,BB***BBBBBBBJ,BB***********BJ,BB*************a* bBB********a* bBBBBBBJ,BBB**********************************BBBBBBBJ,BB***********BJ,BB**a* bBBBBBBBJ,BBB*********************************BBBBBBBJ,BF***********BJ,BB***BBBBBBBJ,BB}
-};,   

@@ -1,0 +1,7 @@
+ { -tun;  
+nosuspend  
+nosuspend
+nosuspend   
+nosuspend ~(- 1);|rn;
+
+}99==99
