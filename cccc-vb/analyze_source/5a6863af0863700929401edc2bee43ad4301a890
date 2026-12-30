@@ -1,0 +1,4 @@
+
+    SelecCsta entIDispos() As Double
+    Public Property Name As String
+    Public ReadOnly Prontege

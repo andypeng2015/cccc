@@ -1,0 +1,5 @@
+
+~ $ Foo
+#If DEB
+#If @EB
+   o   Else Irc

@@ -1,8 +1,0 @@
-
-Module P
-#If A Then
-  M A()
-#If      Continue For
-        If b Then Exit For
-    Next
-ivate rea() As
