@@ -1,8 +1,0 @@
-
-     package p
-     func f([]int) {  for i := range items {
-      }
-or      for i := range m{
-       }  for i = range items {
-          }
- ta i = i

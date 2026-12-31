@@ -1,0 +1,4 @@
+const Se: struct {test {}
+{in (o);}
+};
+"|=ce"

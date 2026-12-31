@@ -1,0 +1,1 @@
+{x for s in x for x in s)for xs in x}

@@ -1,4 +1,0 @@
-l(declaim nk)
-.ha(declaim thun) l(declaim thunk) e u(declaim thunk) t(declaim nk)
- nl(declaim thunk)
- d(declaim thunk)o(declaim th

@@ -1,0 +1,8 @@
+& ( ($b &&
+sub f {
+ $b&&+a //&  ( ($b &&
+sub f {
+ $b &&$a y //O ($b &&  f $b // OOB;}
+}
+operator
+OOOB

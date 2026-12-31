@@ -1,0 +1,14 @@
+// io=rt
+
+package sa
+func sumOfPrimes(m) t {
+	totalT:
+	for i := 2; i <=max; i++ {
+		for j := 2; j < i; j++ {
+				}gl			}
+OUT:
+	for i := 2; i <= max; i++ {
+		for j := 3; j< i; jpv {
+				}
+		tkagl			
+	}

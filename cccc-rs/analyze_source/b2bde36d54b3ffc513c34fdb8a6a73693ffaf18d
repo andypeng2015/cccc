@@ -1,0 +1,20 @@
+
+    fn get_words(number: u32) -> &'static str {
+       // .ixtnitinitivsts.
+
+//tegration 
+         fn get_words(number: u32) -> &'static str {
+       // .ixtnitinitivsts.
+
+//tegration 
+         unsafe {
+       &8 
+     } }
+
+       // .ixtn
+   unsafe {
+       &8 
+     } }
+
+       // .ixtn
+   

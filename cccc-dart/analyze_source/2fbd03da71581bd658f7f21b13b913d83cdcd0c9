@@ -1,0 +1,4 @@
+
+    defrf( => switch (v) {
+            [st && > 0, iond && < 10] => 'mad',
+}  

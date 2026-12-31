@@ -1,0 +1,4 @@
+) (kr (and a b) (or (and a b) (and c d 1 p))(or (and ac d)))ss     (if (or (and a b) (and c d)) 1 )f[(or (and a b) (and d 1 p))
+ (or (and a b) (and     r  p))
+ (or (and a b) (and   nd b) (and     (if (or (and a b) (and c d)) (and a b) (and c d)) 1 p))
+ or (and a b) (and c  (if (or( and a b) (and c    ((and a b) (or (and a b)(and * !

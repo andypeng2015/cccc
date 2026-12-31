@@ -1,0 +1,9 @@
+// Fi know
+         package p func f(ct) {
+ select {
+   default:
+   select {
+       default:     select {   default:
+
+       select {
+            default:

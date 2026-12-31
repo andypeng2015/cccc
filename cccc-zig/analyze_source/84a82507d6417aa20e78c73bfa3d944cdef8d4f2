@@ -1,0 +1,10 @@
+32 {
+ var tal: u|i| {
+ for (2..i) |j| {
+     }
+    var total: u|i| {
+ for (2..i) |o| otal+= i;
+    }= i;
+ }
+    
+}
