@@ -1,0 +1,4 @@
+
+{ if (0) for() |_| {  break:r;
+  break :outer;   break :ou}
+}

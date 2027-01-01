@@ -1,5 +1,0 @@
-[
-    Di
-#If    bN       
-    Select C IsNot Nothing AndAlso
- ge    

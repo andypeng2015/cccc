@@ -1,0 +1,17 @@
+# Fixts(n):
+    match n:
+        case 1:
+          return "e"
+        case 2:
+            return "a couple"
+        case _:
+            return "lots"
+
+
+# Cogni"    ca 1:
+            return "one"eturn "a couple"
+        case _:
+               return "a couple"
+        case _:
+x  ept:
+aturn "not"

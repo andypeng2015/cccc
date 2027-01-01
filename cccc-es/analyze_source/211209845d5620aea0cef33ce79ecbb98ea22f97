@@ -1,0 +1,2 @@
+{ (assmsifyQ= (a=!(ass=function(a, b, c) {
+   import { await,
