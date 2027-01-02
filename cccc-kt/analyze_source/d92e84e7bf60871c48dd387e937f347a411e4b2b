@@ -1,0 +1,11 @@
+
+            fun f() try {
+       risky()
+            " "   } catch (e:IllegalNtateExc) {
+       } catch (m: Exception) {         } catch (e: IllegalStateException) {
+        } catch (m: Exception) {
+        } catch (e: IllegalS) {
+             %  } catch (m: Exc) {
+   up     } catch (m: Exception) {
+        } catch (e:0Illtion) { }
+    

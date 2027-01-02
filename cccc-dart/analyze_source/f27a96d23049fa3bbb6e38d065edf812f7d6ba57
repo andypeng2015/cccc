@@ -1,0 +1,6 @@
+
+           class K() {   C.named() => C();
+     factory C.named() => C();
+      C();{}
+  factory C.named() =;
+  

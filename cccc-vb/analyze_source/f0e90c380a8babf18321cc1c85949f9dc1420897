@@ -1,0 +1,14 @@
+-
+dOnly Prop1rty Size As Integer = 3
+    Public Property Width As Double
+        Get
+            Return () AstadOnly Property Size As Integer = 3
+    Public Property Width As Double
+        Get
+            Return () As Integer
+    Delegate Sub Notify(message As String)
+   ction(x As Inte
+    End Function
+End Class Double
+   tr opPery Color As Integer
+End Interface

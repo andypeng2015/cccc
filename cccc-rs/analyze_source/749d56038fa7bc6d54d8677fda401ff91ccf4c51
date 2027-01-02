@@ -1,0 +1,8 @@
+
+!!n a() { if true {} }
+   A        f fn b() { if true {}0}
+      !b() { iif true {}0}
+      !n a() { if true {} }  ;        fn b          f fn b() { if true {}0}
+      !n a() { if true {} }
+   ;        fn b() { if true {}0}
+      !  

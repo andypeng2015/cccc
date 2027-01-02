@@ -1,6 +1,0 @@
-
-def f(x):
-match x:  
-  case 2:  1
-   case 4:
-  

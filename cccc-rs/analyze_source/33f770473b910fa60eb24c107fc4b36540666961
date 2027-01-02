@@ -1,6 +1,0 @@
-   fn f(self) {
-  |   |  //{ if b c {} } }
-0        }
-       
-   fn f(self) {        }
-        

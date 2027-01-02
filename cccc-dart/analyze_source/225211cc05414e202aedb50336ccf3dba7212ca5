@@ -1,0 +1,5 @@
+    0class C.ned() ={
+  ` C() {}
+C() {}     factory med() => C();
+     factory C.nd() => ; }
+    . 
